@@ -1,0 +1,3630 @@
+[
+ {
+    "crop": "Redgram",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 8,
+    "primaryPest": "",
+    "secondaryPest": "",
+    "majorDisease": "",
+    "scoutingFocus": "",
+    "precautions": {
+      "en": "Ensure proper sowing depth (3-4 cm), treat seed with Trichoderma viride or Metalaxyl, and avoid waterlogging in low-lying patches.",
+      "te": "సరైన విత్తే లోతు (3-4 సెం.మీ) పాటించండి, విత్తనాన్ని ట్రైకోడెర్మా విరిడే లేదా మెటాలాక్సిల్‌తో శుద్ధి చేయండి, పల్లపు ప్రాంతాల్లో నీరు నిలవకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Low",
+      "te": "తక్కువ"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination.",
+      "te": "ఏకరీతి విత్తన మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the field.",
+        "te": "పొలం అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture for seed germination.",
+        "te": "విత్తనం మొలకెత్తడానికి తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Inspect field drainage to avoid water stagnation near root zones.",
+        "te": "వేరు ప్రాంతాల దగ్గర నీరు నిలవకుండా ఉండేలా పొలం డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Redgram",
+    "stage": {
+      "en": "Seedling",
+      "te": "నారుమొక్క దశ"
+    },
+    "DASStart": 9,
+    "DASEnd": 35,
+    "primaryPest": {
+      "en": "Jassids",
+      "te": "జాసిడ్లు"
+    },
+    "secondaryPest": {
+      "en": "Thrips",
+      "te": "త్రిప్స్"
+    },
+    "majorDisease": {
+      "en": "Phytophthora Blight",
+      "te": "ఫైటోఫ్తోరా ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Stem base for water-soaked lesions and young leaves for curling",
+      "te": "కాండం అడుగుభాగంలో నీటిమయమైన మచ్చల కోసం మరియు లేత ఆకుల ముడుచుకుపోవడం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Ensure deep summer ploughing; clear drainage channels to keep root crowns free of standing water.",
+      "te": "లోతైన వేసవి దుక్కి చేయించండి; వేరు మెడ భాగం వద్ద నీరు నిలవకుండా డ్రైనేజీ కాలువలను శుభ్రం చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "todayPriority": {
+      "en": "Protect early seedling stems from fungal collar infections.",
+      "te": "తొలిదశ నారుమొక్కల కాండాలను శిలీంధ్ర కాలర్ తెగుళ్ల నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Monitor the soil-line stem base for dark, water-soaked necrotic lesions",
+        "te": "నేల మట్టం వద్ద కాండం అడుగుభాగంలో ముదురు రంగు, నీటిమయమైన కుళ్లిన మచ్చల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Check young leaf margins for yellowing or upward curling tendencies",
+        "te": "లేత ఆకుల అంచుల్లో పసుపు రంగు మారడం లేదా పైకి ముడుచుకుపోవడం ఉందేమో పరిశీలించండి"
+      },
+      {
+        "en": "Clear field drainage channels to prevent moisture accumulation near root crowns",
+        "te": "వేరు మెడ భాగం దగ్గర తేమ పేరుకుపోకుండా పొలం డ్రైనేజీ కాలువలను శుభ్రం చేయండి"
+      },
+      {
+        "en": "Perform gap filling promptly to preserve target row spacing populations",
+        "te": "వరుస అంతరం జనసాంద్రతను కాపాడేందుకు వెంటనే ఖాళీలను పూడ్చండి"
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Redgram",
+    "stage": {
+      "en": "Vegetative",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 36,
+    "DASEnd": 90,
+    "primaryPest": {
+      "en": "Spotted Pod Borer (Maruca)",
+      "te": "మచ్చల కాయ తొలిచే పురుగు (మరుకా)"
+    },
+    "secondaryPest": {
+      "en": "Blister Beetle",
+      "te": "బొబ్బల పురుగు"
+    },
+    "majorDisease": {
+      "en": "Fusarium Wilt",
+      "te": "ఫ్యూసేరియం ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Sudden wilting of patches or branches; webbing behavior on leaf axils",
+      "te": "పాచెస్ లేదా కొమ్మలు అకస్మాత్తుగా వాడిపోవడం; ఆకు కక్షాల వద్ద గూడు అల్లే ప్రవర్తన"
+    },
+    "precautions": {
+      "en": "Rogue out wilt-infected plants immediately; maintain proper inter-row spacing to minimize microclimate humidity.",
+      "te": "ఎండు తెగులు సోకిన మొక్కలను వెంటనే తొలగించండి; సూక్ష్మ వాతావరణ తేమను తగ్గించేందుకు వరుసల మధ్య సరైన అంతరం పాటించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Monitor branch structural integrity and field wilt patches.",
+      "te": "కొమ్మల నిర్మాణ స్థిరత్వాన్ని మరియు పొలంలో ఎండిపోతున్న పాచెస్‌ను పరిశీలించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Identify patches showing sudden foliage drooping and inspect for internal stem browning",
+        "te": "అకస్మాత్తుగా ఆకులు వాడిపోతున్న పాచెస్‌ను గుర్తించి, కాండం లోపల గోధుమ రంగుకు మారడాన్ని పరిశీలించండి"
+      },
+      {
+        "en": "Examine leaf axils and terminal shoots for early silk-webbing behavior",
+        "te": "తొలిదశ పట్టు గూడు అల్లే ప్రవర్తన కోసం ఆకు కక్షాలను మరియు కొన కొమ్మలను పరిశీలించండి"
+      },
+      {
+        "en": "Run regular inter-row cultivation to keep the soil surface airy and clean",
+        "te": "నేల ఉపరితలం గాలి ఆడేలా, శుభ్రంగా ఉండేందుకు వరుసల మధ్య క్రమం తప్పకుండా అంతరకృషి చేయండి"
+      },
+      {
+        "en": "Nip the primary terminal buds on old plants to stimulate lateral canopy expansion",
+        "te": "పార్శ్వ కొమ్మల విస్తరణను ప్రోత్సహించేందుకు పాత మొక్కల ప్రధాన కొన మొగ్గలను తుంచండి"
+      }
+    ],
+    "reportMode": "EARLY_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Redgram",
+    "stage": {
+      "en": "Flowering",
+      "te": "పూత దశ"
+    },
+    "DASStart": 91,
+    "DASEnd": 130,
+    "primaryPest": {
+      "en": "Gram Pod Borer (Helicoverpa)",
+      "te": "శనగ కాయ తొలిచే పురుగు (హెలికోవెర్పా)"
+    },
+    "secondaryPest": {
+      "en": "Plume Moth",
+      "te": "ఈక పురుగు"
+    },
+    "majorDisease": {
+      "en": "Sterility Mosaic Disease",
+      "te": "వంధ్యత్వ నల్లమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Flower clusters for drop or chewing damage; mosaic symptoms (pale green leaves with no flowers)",
+      "te": "పూల గుత్తులు రాలిపోవడం లేదా కొరికిన నష్టం కోసం; మొజాయిక్ లక్షణాలు (పూలు లేకుండా లేత ఆకుపచ్చ ఆకులు) కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Install pheromone traps @5 per hectare; spray acaricides early to eliminate the mite vectors spreading sterility mosaic.",
+      "te": "హెక్టారుకు 5 చొప్పున ఫెరమోన్ ఉచ్చులను ఏర్పాటు చేయండి; వంధ్యత్వ మొజాయిక్‌ను వ్యాప్తి చేసే పురుగు వాహకాలను నివారించేందుకు ముందుగానే మైటిసైడ్లను పిచికారీ చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Maximize flower retention and monitor canopy discoloration.",
+      "te": "పూల నిలుపుదలను గరిష్టం చేసి, ఆకుల రంగు మార్పును పరిశీలించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Fix pheromone traps just above the crop canopy line across the field",
+        "te": "పొలం అంతటా పంట ఆకుల మట్టానికి కొంచెం పైన ఫెరమోన్ ఉచ్చులను అమర్చండి"
+      },
+      {
+        "en": "Gently shake flower clusters over a collection cloth to check for larvae",
+        "te": "గొంగళి పురుగుల కోసం పరిశీలించేందుకు పూల గుత్తులను సేకరణ గుడ్డపై మెల్లగా కుదపండి"
+      },
+      {
+        "en": "Scout for patches of pale green, bushy foliage devoid of flower buds",
+        "te": "పూమొగ్గలు లేని లేత ఆకుపచ్చ, దట్టమైన ఆకుల పాచెస్ కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Ensure steady soil moisture status to prevent physical bud dropping stress",
+        "te": "మొగ్గలు రాలిపోయే ఒత్తిడిని నివారించేందుకు స్థిరమైన నేల తేమను కాపాడండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Redgram",
+    "stage": {
+      "en": "Pod Development",
+      "te": "కాయ అభివృద్ధి దశ"
+    },
+    "DASStart": 131,
+    "DASEnd": 175,
+    "primaryPest": {
+      "en": "Pod Fly",
+      "te": "కాయ ఈగ"
+    },
+    "secondaryPest": {
+      "en": "Red Pod Borer",
+      "te": "ఎర్ర కాయ తొలిచే పురుగు"
+    },
+    "majorDisease": {
+      "en": "Dry Root Rot",
+      "te": "ఎండు వేరు కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Bored holes on pods and internal seed damage; premature drying of whole plants",
+      "te": "కాయలపై తొలిచిన రంధ్రాలు మరియు లోపలి విత్తన నష్టం; మొక్కలు మొత్తం ముందుగానే ఎండిపోవడం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Monitor pod wall surfaces for tiny egg punctures; ensure need-based systematic insecticide applications before pods harden.",
+      "te": "కాయ గోడ ఉపరితలాలపై చిన్న గుడ్డు రంధ్రాల కోసం పరిశీలించండి; కాయలు గట్టిపడకముందే అవసరాన్ని బట్టి క్రమబద్ధమైన పురుగుమందుల వినియోగం చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect maturing pods from internal seed-feeding pests.",
+      "te": "పక్వానికి వస్తున్న కాయలను లోపలి విత్తనాలను తినే పురుగుల నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Look closely at the green pod walls for tiny pinpoint egg entry punctures",
+        "te": "పచ్చి కాయ గోడలపై చిన్న సూది మొన గుడ్డు ప్రవేశ రంధ్రాల కోసం జాగ్రత్తగా పరిశీలించండి"
+      },
+      {
+        "en": "Check individual pods for clean, round exit holes or localized discoloration",
+        "te": "ఒక్కొక్క కాయను శుభ్రమైన, గుండ్రని బయటికి వచ్చిన రంధ్రాలు లేదా స్థానిక రంగు మార్పు కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Monitor older plants for rapid, premature drying out linked to root rot",
+        "te": "వేరు కుళ్లుకు సంబంధించి పాత మొక్కలు వేగంగా, ముందుగానే ఎండిపోవడాన్ని పరిశీలించండి"
+      },
+      {
+        "en": "Collect and clear away infested fallen pods to restrict pest cycles",
+        "te": "పురుగుల చక్రాన్ని అరికట్టేందుకు పురుగు సోకిన రాలిన కాయలను సేకరించి తొలగించండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Redgram",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 176,
+    "DASEnd": 200,
+    "primaryPest": {
+      "en": "Pod Fly",
+      "te": "కాయ ఈగ"
+    },
+    "secondaryPest": "",
+    "majorDisease": "",
+    "scoutingFocus": {
+      "en": "Pods for shattering and moisture readiness",
+      "te": "కాయలు రాలిపోవడం మరియు తేమ సిద్ధత కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Harvest when 80% of pods turn dry and brown; avoid delayed harvest to reduce shattering and storage pest carryover.",
+      "te": "80% కాయలు ఎండి గోధుమ రంగుకు మారినప్పుడు కోత కోయండి; రాలిపోవడం మరియు నిల్వ పురుగుల వ్యాప్తిని తగ్గించేందుకు ఆలస్యమైన కోతను నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete timely harvest and minimize pod shattering losses.",
+      "te": "సకాలంలో కోతను పూర్తి చేసి కాయలు రాలిపోయే నష్టాలను తగ్గించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check pod color and dryness across different parts of the field.",
+        "te": "పొలంలోని వివిధ ప్రాంతాల్లో కాయల రంగు మరియు ఎండిన స్థితిని పరిశీలించండి."
+      },
+      {
+        "en": "Harvest in early morning hours to reduce pod shattering.",
+        "te": "కాయలు రాలిపోవడాన్ని తగ్గించేందుకు తెల్లవారుజామున కోత కోయండి."
+      },
+      {
+        "en": "Sun-dry harvested pods before threshing and storage.",
+        "te": "నూర్పిడి మరియు నిల్వ చేయడానికి ముందు కోసిన కాయలను ఎండలో ఆరబెట్టండి."
+      },
+      {
+        "en": "Clear field residue promptly to reduce carryover pest populations.",
+        "te": "పురుగుల వ్యాప్తిని తగ్గించేందుకు పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Groundnut",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 7,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Treat seed with Rhizobium and PSB culture, sow at proper depth in moist soil, and avoid crusting.",
+      "te": "విత్తనాన్ని రైజోబియం మరియు పిఎస్‌బి కల్చర్‌తో శుద్ధి చేసి, తేమగా ఉన్న నేలలో సరైన లోతులో విత్తండి, నేల గట్టిపడకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Low",
+      "te": "తక్కువ"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination.",
+      "te": "ఏకరీతి విత్తన మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the field.",
+        "te": "పొలం అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture for seed germination.",
+        "te": "విత్తనం మొలకెత్తడానికి తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Inspect field drainage to avoid water stagnation.",
+        "te": "నీరు నిలవకుండా ఉండేలా పొలం డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Groundnut",
+    "stage": {
+      "en": "Establishment",
+      "te": "స్థాపన దశ"
+    },
+    "DASStart": 8,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Leaf Miner",
+      "te": "ఆకు తొలిచే పురుగు"
+    },
+    "secondaryPest": {
+      "en": "White Grub",
+      "te": "తెల్ల గొంగళి పురుగు (గ్రబ్)"
+    },
+    "majorDisease": {
+      "en": "Collar Rot",
+      "te": "కాలర్ కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Stem base and young leaves",
+      "te": "కాండం అడుగుభాగం మరియు లేత ఆకులు"
+    },
+    "precautions": {
+      "en": "Complete gap filling by 10-12 DAS and start shallow hoeing to keep the field weed free.",
+      "te": "10-12 రోజుల్లోపు ఖాళీలు పూడ్చడం పూర్తి చేయండి, పొలం కలుపు లేకుండా ఉండేందుకు నిస్సారంగా గుంటక వేయడం ప్రారంభించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Low",
+      "te": "తక్కువ"
+    },
+    "todayPriority": {
+      "en": "Achieve high seedling survival and healthy root zones.",
+      "te": "అధిక నారుమొక్కల మనుగడ మరియు ఆరోగ్యకరమైన వేరు వ్యవస్థను సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Count emerged seedlings along rows to identify gaps requiring attention",
+        "te": "శ్రద్ధ అవసరమైన ఖాళీలను గుర్తించేందుకు వరుసల వెంట మొలకెత్తిన నారుమొక్కలను లెక్కించండి"
+      },
+      {
+        "en": "Examine the soil-line collar area of wilting seedlings for dark lesions",
+        "te": "వాడిపోతున్న నారుమొక్కల నేల మట్టం వద్ద కాలర్ ప్రాంతంలో ముదురు మచ్చల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Check loose soil around isolated wilting patches for root-chewing grubs",
+        "te": "విడివిడిగా వాడిపోతున్న ప్రాంతాల చుట్టూ వదులైన నేలలో వేరు తినే గొంగళి పురుగుల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Execute early shallow hoeing to keep field lines completely weed-free",
+        "te": "పొలం వరుసలు పూర్తిగా కలుపు లేకుండా ఉండేందుకు ముందుగానే నిస్సార గుంటక వేయండి"
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Groundnut",
+    "stage": {
+      "en": "Vegetative",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 45,
+    "primaryPest": {
+      "en": "Leaf Miner",
+      "te": "ఆకు తొలిచే పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Tobacco Caterpillar",
+      "te": "పొగాకు లద్దె పురుగు"
+    },
+    "majorDisease": {
+      "en": "Leaf Spot",
+      "te": "ఆకుమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Leaf surface",
+      "te": "ఆకు ఉపరితలం"
+    },
+    "precautions": {
+      "en": "Complete manual weeding rounds by 35-45 DAS; keep the crop weed-free through this window.",
+      "te": "35-45 రోజుల్లోపు చేతితో కలుపు తీయడం పూర్తి చేయండి; ఈ దశలో పంటను కలుపు లేకుండా ఉంచండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "todayPriority": {
+      "en": "Build a dense, clean vegetative canopy layer.",
+      "te": "దట్టమైన, శుభ్రమైన ఆకుల విస్తరణను పెంపొందించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Scan leaflets for clear, blister-like tunnels or internal mining tracks",
+        "te": "ఆకులపై స్పష్టమైన బొబ్బల వంటి సొరంగాలు లేదా లోపలి తొలిచిన మార్గాల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Look out for scraped leaf surfaces or early caterpillar egg clusters",
+        "te": "గీరిన ఆకు ఉపరితలాలు లేదా తొలిదశ లద్దె పురుగు గుడ్ల గుత్తుల కోసం గమనించండి"
+      },
+      {
+        "en": "Complete the final deep inter-cultivation before the crop begins pegging",
+        "te": "పంట పెగ్గింగ్ ప్రారంభించకముందే చివరి లోతైన అంతరకృషిని పూర్తి చేయండి"
+      },
+      {
+        "en": "Check the lowest leaf tier for small, premature chlorotic spots",
+        "te": "అట్టడుగు ఆకుల వరుసలో చిన్న, ముందస్తు పసుపు మచ్చల కోసం పరిశీలించండి"
+      }
+    ],
+    "reportMode": "EARLY_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Groundnut",
+    "stage": {
+      "en": "Flowering_Pegging",
+      "te": "పూత మరియు పెగ్గింగ్ దశ"
+    },
+    "DASStart": 46,
+    "DASEnd": 75,
+    "primaryPest": {
+      "en": "Tobacco Caterpillar",
+      "te": "పొగాకు లద్దె పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Leaf Miner",
+      "te": "ఆకు తొలిచే పురుగు"
+    },
+    "majorDisease": {
+      "en": "Early Leaf Spot",
+      "te": "తొలిదశ ఆకుమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Canopy and pegging zone",
+      "te": "ఆకుల విస్తరణ మరియు పెగ్గింగ్ ప్రాంతం"
+    },
+    "precautions": {
+      "en": "Apply gypsum at pegging to enhance pod formation; stop mechanical hoeing to protect downward pegs.",
+      "te": "కాయ ఏర్పాటును మెరుగుపరచేందుకు పెగ్గింగ్ సమయంలో జిప్సం వేయండి; కిందికి దిగుతున్న పెగ్‌లను రక్షించేందుకు యాంత్రిక గుంటక వేయడం నిలిపివేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Ensure unhindered peg entry into the soil matrix.",
+      "te": "పెగ్‌లు నేలలోకి ఎలాంటి అడ్డంకి లేకుండా దిగేలా చూసుకోండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Cease all mechanical hoeing or inter-cultivation to protect downward pegs",
+        "te": "కిందికి దిగుతున్న పెగ్‌లను రక్షించేందుకు యాంత్రిక గుంటక లేదా అంతరకృషిని పూర్తిగా నిలిపివేయండి"
+      },
+      {
+        "en": "Inspect the foliage canopy for distinct circular brown spots with yellow halos",
+        "te": "పసుపు వలయంతో కూడిన స్పష్టమైన గుండ్రని గోధుమ రంగు మచ్చల కోసం ఆకుల విస్తరణను పరిశీలించండి"
+      },
+      {
+        "en": "Keep the topsoil loose and moderately moist to aid easy peg penetration",
+        "te": "పెగ్‌లు సులభంగా దిగేందుకు పైపొర నేలను వదులుగా, మోస్తరు తేమగా ఉంచండి"
+      },
+      {
+        "en": "Set up light traps at the field periphery to capture active adult moths",
+        "te": "చురుకుగా ఉన్న పెద్ద రెక్కల పురుగులను పట్టుకునేందుకు పొలం అంచున లైట్ ట్రాప్‌లను ఏర్పాటు చేయండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Groundnut",
+    "stage": {
+      "en": "Pod_Formation",
+      "te": "కాయ ఏర్పాటు దశ"
+    },
+    "DASStart": 76,
+    "DASEnd": 105,
+    "primaryPest": {
+      "en": "Leaf Miner",
+      "te": "ఆకు తొలిచే పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Tobacco Caterpillar",
+      "te": "పొగాకు లద్దె పురుగు"
+    },
+    "majorDisease": {
+      "en": "Late Leaf Spot",
+      "te": "చివరిదశ ఆకుమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Canopy and root zone",
+      "te": "ఆకుల విస్తరణ మరియు వేరు ప్రాంతం"
+    },
+    "precautions": {
+      "en": "Maintain moisture through pod filling; inspect for early defoliation caused by leaf spot progression.",
+      "te": "కాయ నిండే దశ వరకు తేమను కాపాడండి; ఆకుమచ్చ తెగులు వ్యాప్తి వల్ల కలిగే ముందస్తు ఆకు రాలడాన్ని పరిశీలించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Prevent early defoliation to maximize pod weight.",
+      "te": "కాయ బరువును గరిష్టం చేసేందుకు ముందస్తు ఆకు రాలడాన్ని నివారించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check lower leaf layers for dark, halo-less lesions underneath the foliage",
+        "te": "ఆకుల కింది వరుసలో వలయం లేని ముదురు మచ్చల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Evaluate total leaf drop levels to monitor overall plant stamina",
+        "te": "మొక్క మొత్తం ఆరోగ్య స్థితిని అంచనా వేయడానికి మొత్తం ఆకు రాలిన స్థాయిని పరిశీలించండి"
+      },
+      {
+        "en": "Uproot a few sample plants at random to check pod shell hardening",
+        "te": "కాయ పెంకు గట్టిపడటాన్ని పరిశీలించేందుకు కొన్ని నమూనా మొక్కలను యాదృచ్ఛికంగా పీకి చూడండి"
+      },
+      {
+        "en": "Maintain moisture availability during the final critical pod-filling phase",
+        "te": "కీలకమైన చివరి కాయ నిండే దశలో తేమ లభ్యతను కాపాడండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Groundnut",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 106,
+    "DASEnd": 130,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": {
+      "en": "Late Leaf Spot",
+      "te": "చివరిదశ ఆకుమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Pod shell hardening and kernel fill on sample plants",
+      "te": "నమూనా మొక్కలలో కాయ పెంకు గట్టిపడటం మరియు గింజ నిండడం"
+    },
+    "precautions": {
+      "en": "Harvest when 80% of pods are matured and seed moisture is at 18-20%; avoid delayed digging to reduce pod loss.",
+      "te": "80% కాయలు పక్వానికి వచ్చి, విత్తన తేమ 18-20% ఉన్నప్పుడు కోత కోయండి; కాయ నష్టాన్ని తగ్గించేందుకు ఆలస్యంగా తవ్వడాన్ని నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Confirm pod maturity and complete timely harvest.",
+      "te": "కాయ పక్వతను నిర్ధారించి సకాలంలో కోతను పూర్తి చేయండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Pull sample plants to check internal shell darkening and vein pattern.",
+        "te": "పెంకు లోపలి రంగు మారడం మరియు సిర నమూనాను పరిశీలించేందుకు నమూనా మొక్కలను పీకి చూడండి."
+      },
+      {
+        "en": "Plan digging or pulling once 80% of pods have matured.",
+        "te": "80% కాయలు పక్వానికి వచ్చిన తర్వాత తవ్వడం లేదా పీకడం ప్రణాళిక వేయండి."
+      },
+      {
+        "en": "Sun-dry pulled plants before stripping and storage.",
+        "te": "వేరు చేసి నిల్వ చేయడానికి ముందు పీకిన మొక్కలను ఎండలో ఆరబెట్టండి."
+      },
+      {
+        "en": "Clear field residue promptly to reduce disease carryover.",
+        "te": "తెగులు వ్యాప్తిని తగ్గించేందుకు పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": false,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chilli",
+    "stage": {
+      "en": "Nursery",
+      "te": "నారుమడి దశ"
+    },
+    "DASStart": 11,
+    "DASEnd": 35,
+    "primaryPest": {
+      "en": "Thrips",
+      "te": "త్రిప్స్"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Damping Off",
+      "te": "నారుకుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Tender leaves",
+      "te": "లేత ఆకులు"
+    },
+    "precautions": {
+      "en": "Maintain healthy nursery conditions and cover beds with fine nylon net to exclude vector insects.",
+      "te": "ఆరోగ్యకరమైన నారుమడి పరిస్థితులను కాపాడండి, వాహక పురుగులు రాకుండా మడులను సన్న నైలాన్ నెట్‌తో కప్పండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Low",
+      "te": "తక్కువ"
+    },
+    "todayPriority": {
+      "en": "Nurture vigorous and pathogen-free seedlings.",
+      "te": "బలంగా, తెగుళ్లు లేని నారుమొక్కలను పెంచండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Keep nursery beds covered with a fine nylon net to exclude vector insects",
+        "te": "వాహక పురుగులు రాకుండా నారుమడులను సన్న నైలాన్ నెట్‌తో కప్పి ఉంచండి"
+      },
+      {
+        "en": "Practice regulated, light watering cycles to avoid bed saturation",
+        "te": "మడి తడిసిపోకుండా నియంత్రిత, తేలికపాటి నీటి తడులు ఇవ్వండి"
+      },
+      {
+        "en": "Apply bio-agents like Trichoderma to the nursery soil bed profile",
+        "te": "నారుమడి నేలలో ట్రైకోడెర్మా వంటి జీవ నియంత్రణ మందులను వేయండి"
+      },
+      {
+        "en": "Sort and discard weak, stunted, or pale seedlings prior to uprooting",
+        "te": "నారు పీకే ముందు బలహీనమైన, ఎదుగుదల లేని, పాలిపోయిన నారుమొక్కలను వేరుచేసి తీసివేయండి"
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chilli",
+    "stage": {
+      "en": "Vegetative",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 36,
+    "DASEnd": 70,
+    "primaryPest": {
+      "en": "Black Thrips",
+      "te": "నల్ల త్రిప్స్"
+    },
+    "secondaryPest": {
+      "en": "Mites",
+      "te": "నల్లి పురుగులు"
+    },
+    "majorDisease": {
+      "en": "Leaf Curl Virus",
+      "te": "ఆకుముడత వైరస్"
+    },
+    "scoutingFocus": {
+      "en": "Tender shoots and upper leaves",
+      "te": "లేత చిగుళ్లు మరియు పై ఆకులు"
+    },
+    "precautions": {
+      "en": "Inspect leaf curling symptoms after transplanting and rogue out virus-affected plants early.",
+      "te": "నాటిన తర్వాత ఆకుముడత లక్షణాలను పరిశీలించి, వైరస్ సోకిన మొక్కలను ముందుగానే తొలగించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Establish crop architecture and monitor vector activity.",
+      "te": "పంట నిర్మాణాన్ని ఏర్పరచి, వాహక పురుగుల కదలికను పరిశీలించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Erect yellow and blue sticky traps right above the crop canopy height",
+        "te": "పంట ఆకుల ఎత్తుకు కొంచెం పైన పసుపు మరియు నీలం జిగురు ఎరలను ఏర్పాటు చేయండి"
+      },
+      {
+        "en": "Observe structural leaf deformation to separate upward and downward curling",
+        "te": "పైకి ముడుచుకోవడం మరియు కిందికి ముడుచుకోవడం వేరు చేసేందుకు ఆకుల వైకల్యాన్ని గమనించండి"
+      },
+      {
+        "en": "Uproot and deeply bury field plants exhibiting clear mosaic or stunting signs",
+        "te": "స్పష్టమైన మొజాయిక్ లేదా ఎదుగుదల లోపం కనిపించే మొక్కలను పీకి లోతుగా పూడ్చిపెట్టండి"
+      },
+      {
+        "en": "Provide balanced micro-nutrition to enhance early plant structural strength",
+        "te": "తొలిదశ మొక్కల నిర్మాణ బలాన్ని పెంచేందుకు సమతుల్య సూక్ష్మ పోషకాలను అందించండి"
+      }
+    ],
+    "reportMode": "EARLY_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chilli",
+    "stage": {
+      "en": "Flowering",
+      "te": "పూత దశ"
+    },
+    "DASStart": 71,
+    "DASEnd": 100,
+    "primaryPest": {
+      "en": "Black Thrips",
+      "te": "నల్ల త్రిప్స్"
+    },
+    "secondaryPest": {
+      "en": "Mites",
+      "te": "నల్లి పురుగులు"
+    },
+    "majorDisease": {
+      "en": "Anthracnose",
+      "te": "కాయకుళ్లు తెగులు (ఆంత్రాక్నోస్)"
+    },
+    "scoutingFocus": {
+      "en": "Flowers and buds",
+      "te": "పూలు మరియు మొగ్గలు"
+    },
+    "precautions": {
+      "en": "Monitor flower drop and maintain uniform soil moisture during flowering.",
+      "te": "పూత దశలో పూలు రాలడాన్ని పరిశీలించి, ఏకరీతి నేల తేమను కాపాడండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Safeguard flower retention and early pod formation.",
+      "te": "పూల నిలుపుదల మరియు తొలిదశ కాయ ఏర్పాటును కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Gently tap flower clusters over a clean white surface to assess active insect load",
+        "te": "పురుగుల ఉనికిని అంచనా వేసేందుకు పూల గుత్తులను శుభ్రమైన తెల్ల ఉపరితలంపై మెల్లగా కొట్టి చూడండి"
+      },
+      {
+        "en": "Inspect the growing tips and twigs for water-soaked necrotic drying symptoms",
+        "te": "ఎదుగుతున్న కొనలు మరియు రెమ్మలలో నీటిమయమైన కుళ్లిన ఎండు లక్షణాల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Maintain uniform soil moisture levels to minimize physical flower shedding",
+        "te": "పూలు రాలడాన్ని తగ్గించేందుకు ఏకరీతి నేల తేమ స్థాయిలను కాపాడండి"
+      },
+      {
+        "en": "Clean out channel boundaries to ensure efficient drainage of excess water",
+        "te": "అధిక నీరు సమర్థవంతంగా బయటకు పోయేందుకు కాలువ గట్లను శుభ్రం చేయండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chilli",
+    "stage": {
+      "en": "Fruiting",
+      "te": "కాయ దశ"
+    },
+    "DASStart": 101,
+    "DASEnd": 160,
+    "primaryPest": {
+      "en": "Black Thrips",
+      "te": "నల్ల త్రిప్స్"
+    },
+    "secondaryPest": {
+      "en": "Fruit Borer",
+      "te": "కాయ తొలిచే పురుగు"
+    },
+    "majorDisease": {
+      "en": "Anthracnose",
+      "te": "కాయకుళ్లు తెగులు (ఆంత్రాక్నోస్)"
+    },
+    "scoutingFocus": {
+      "en": "Flowers and fruits",
+      "te": "పూలు మరియు కాయలు"
+    },
+    "precautions": {
+      "en": "Inspect fruits regularly for sunken spots and boring damage as the crop moves into repeated picking cycles.",
+      "te": "పంట పదేపదే కోత దశలోకి వెళ్తున్న కొద్దీ కాయలలో గుంటలు పడిన మచ్చలు మరియు తొలిచిన నష్టం కోసం క్రమం తప్పకుండా పరిశీలించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect mature pods from rot and bore damage.",
+      "te": "పక్వానికి వచ్చిన కాయలను కుళ్లు మరియు తొలిచే నష్టం నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Examine developing green and red pods for circular, sunken necrotic spots",
+        "te": "పెరుగుతున్న పచ్చి మరియు ఎర్ర కాయలలో గుండ్రని, గుంటలు పడిన కుళ్లిన మచ్చల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Check fruits for neat entry holes or larval boring marks near the calyx",
+        "te": "కాయ కాడ దగ్గర శుభ్రమైన ప్రవేశ రంధ్రాలు లేదా లార్వా తొలిచిన గుర్తుల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Collect all rotten, dropped, or insect-damaged fruits from the field rows",
+        "te": "పొలం వరుసల్లో కుళ్లిన, రాలిన లేదా పురుగు సోకిన కాయలన్నింటినీ ఏరి తీసివేయండి"
+      },
+      {
+        "en": "Initiate picking of ripe, mature chillies during clear, dry daylight hours",
+        "te": "పండిన, పక్వానికి వచ్చిన మిర్చిని ఎండ ఉన్న, పొడి పగటి వేళల్లో కోత ప్రారంభించండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chilli",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 161,
+    "DASEnd": 210,
+    "primaryPest": {
+      "en": "Fruit Borer",
+      "te": "కాయ తొలిచే పురుగు"
+    },
+    "secondaryPest": null,
+    "majorDisease": {
+      "en": "Anthracnose",
+      "te": "కాయకుళ్లు తెగులు (ఆంత్రాక్నోస్)"
+    },
+    "scoutingFocus": {
+      "en": "Picked and unpicked pods for rot spread during storage and drying",
+      "te": "నిల్వ మరియు ఎండబెట్టే సమయంలో కుళ్లు వ్యాప్తి కోసం కోసిన మరియు కోయని కాయలను పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Continue periodic picking rounds of red-ripe pods; dry harvested chillies quickly to avoid post-harvest rot.",
+      "te": "ఎర్రగా పండిన కాయలను క్రమం తప్పకుండా కోస్తూ ఉండండి; కోత తర్వాత కుళ్లు రాకుండా కోసిన మిర్చిని త్వరగా ఎండబెట్టండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete repeated picking rounds and preserve pod quality.",
+      "te": "పదేపదే కోత రౌండ్లను పూర్తి చేసి కాయ నాణ్యతను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Pick fully red, mature pods in each round to encourage further flowering.",
+        "te": "మరింత పూత రావడాన్ని ప్రోత్సహించేందుకు ప్రతి రౌండ్‌లో పూర్తిగా ఎర్రగా పక్వానికి వచ్చిన కాయలను కోయండి."
+      },
+      {
+        "en": "Segregate anthracnose-affected pods before drying.",
+        "te": "ఎండబెట్టే ముందు కాయకుళ్లు తెగులు సోకిన కాయలను వేరు చేయండి."
+      },
+      {
+        "en": "Spread picked pods thinly for quick, even sun drying.",
+        "te": "త్వరగా, ఏకరీతిగా ఎండేందుకు కోసిన కాయలను పలుచగా పరచండి."
+      },
+      {
+        "en": "Clear fallen and rotten fruit from the field between picking rounds.",
+        "te": "కోత రౌండ్ల మధ్య పొలంలో రాలిన మరియు కుళ్లిన కాయలను తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Castor",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 8,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Sow resistant varieties like Kranthi or Jyothi at proper depth; treat seed with Carbendazim to protect against soil pathogens.",
+      "te": "క్రాంతి లేదా జ్యోతి వంటి తెగుళ్లను తట్టుకునే రకాలను సరైన లోతులో విత్తండి; నేల ద్వారా వచ్చే తెగుళ్ల నుండి రక్షణకు విత్తనాన్ని కార్బెండజిమ్‌తో శుద్ధి చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Low",
+      "te": "తక్కువ"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination.",
+      "te": "ఏకరీతి విత్తన మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the field.",
+        "te": "పొలం అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture for seed germination.",
+        "te": "విత్తనం మొలకెత్తడానికి తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Inspect field drainage to avoid water stagnation.",
+        "te": "నీరు నిలవకుండా ఉండేలా పొలం డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Castor",
+    "stage": {
+      "en": "Seedling",
+      "te": "నారుమొక్క దశ"
+    },
+    "DASStart": 9,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Leafhopper (Empoasca)",
+      "te": "ఆకుదూకే పురుగు (ఎంపోయాస్కా)"
+    },
+    "secondaryPest": {
+      "en": "Thrips",
+      "te": "త్రిప్స్"
+    },
+    "majorDisease": {
+      "en": "Seedling Blight (Phytophthora)",
+      "te": "నారు ఎండు తెగులు (ఫైటోఫ్తోరా)"
+    },
+    "scoutingFocus": {
+      "en": "Cotyledons and lower leaf margins for hopperburn (yellowing and downward curling)",
+      "te": "గింజాకులు మరియు కింది ఆకుల అంచుల్లో హాపర్‌బర్న్ (పసుపు రంగు మారడం మరియు కిందికి ముడుచుకోవడం) కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Maintain a loose, well-drained topsoil around seedling stems and thin to recommended single-plant stand.",
+      "te": "నారుమొక్కల కాండం చుట్టూ వదులుగా, నీరు ఇంకే నేలను కాపాడండి, సిఫారసు చేసిన ఒక్కో మొక్క దూరానికి తగినట్టుగా పలచన చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "todayPriority": {
+      "en": "Protect early cotyledons and secure uniform crop establishment.",
+      "te": "తొలిదశ గింజాకులను రక్షించి, ఏకరీతి పంట స్థాపనను నిర్ధారించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check large cotyledon leaves for water-soaked reddish-brown circular spots",
+        "te": "పెద్ద గింజాకులలో నీటిమయమైన ఎరుపు-గోధుమ రంగు గుండ్రని మచ్చల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Inspect the outer margins of first true leaves for downward curling or yellowing",
+        "te": "మొదటి నిజమైన ఆకుల బయటి అంచుల్లో కిందికి ముడుచుకోవడం లేదా పసుపు రంగు మారడం కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Maintain a loose, well-drained topsoil structure around the seedling stems",
+        "te": "నారుమొక్కల కాండం చుట్టూ వదులుగా, నీరు ఇంకే నేల నిర్మాణాన్ని కాపాడండి"
+      },
+      {
+        "en": "Thin out weak companion plants to maintain exact recommended single stand counts",
+        "te": "సిఫారసు చేసిన ఒక్కో మొక్క సంఖ్యను కాపాడేందుకు బలహీన పక్క మొక్కలను తొలగించండి"
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Castor",
+    "stage": {
+      "en": "Vegetative",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 65,
+    "primaryPest": {
+      "en": "Castor Semi-Looper",
+      "te": "ఆముదం అర్ధ-లూపర్ పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Tobacco Caterpillar",
+      "te": "పొగాకు లద్దె పురుగు"
+    },
+    "majorDisease": {
+      "en": "Castor Wilt (Fusarium)",
+      "te": "ఆముదం ఎండు తెగులు (ఫ్యూసేరియం)"
+    },
+    "scoutingFocus": {
+      "en": "Defoliation lines on lower leaves and sudden drooping/drying of upper foliage",
+      "te": "కింది ఆకులలో తిన్న గీతలు మరియు పై ఆకులు అకస్మాత్తుగా వాడిపోవడం/ఎండిపోవడం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Hand-pick semi-looper larvae in early stages; introduce bird perches throughout the field to promote natural predators.",
+      "te": "తొలిదశలో అర్ధ-లూపర్ లార్వాలను చేతితో ఏరి తీయండి; సహజ శత్రు పక్షులను ప్రోత్సహించేందుకు పొలం అంతటా పక్షి స్థావరాలను ఏర్పాటు చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Manage leaf-defoliating caterpillars and monitor stalk health.",
+      "te": "ఆకులు తినే లద్దె పురుగులను నియంత్రించి, కాండం ఆరోగ్యాన్ని పరిశీలించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect the lower canopy leaves daily for clean-cut chewing or defoliation lines",
+        "te": "కింది ఆకుల్లో శుభ్రంగా కొరికిన లేదా తిన్న గీతల కోసం ప్రతిరోజూ పరిశీలించండి"
+      },
+      {
+        "en": "Install tall, sturdy wooden bird perches evenly across the field grid",
+        "te": "పొలం అంతటా సమానంగా పొడవైన, గట్టి కర్ర పక్షి స్థావరాలను ఏర్పాటు చేయండి"
+      },
+      {
+        "en": "Identify plants showing sudden leaf drooping or dark streaks along the stem",
+        "te": "అకస్మాత్తుగా ఆకులు వాడిపోవడం లేదా కాండం వెంబడి ముదురు రంగు చారలు కనిపించే మొక్కలను గుర్తించండి"
+      },
+      {
+        "en": "Conduct shallow hoeing between rows to expose soil-dwelling pest pupae",
+        "te": "నేలలో ఉండే పురుగుల కోశస్థ దశను బయటపెట్టేందుకు వరుసల మధ్య నిస్సార గుంటక వేయండి"
+      }
+    ],
+    "reportMode": "EARLY_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Castor",
+    "stage": {
+      "en": "Flowering_Spike_Initiation",
+      "te": "పూత మరియు కంకి ప్రారంభ దశ"
+    },
+    "DASStart": 66,
+    "DASEnd": 105,
+    "primaryPest": {
+      "en": "Capsule Borer",
+      "te": "గింజకాయ తొలిచే పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Thrips",
+      "te": "త్రిప్స్"
+    },
+    "majorDisease": {
+      "en": "Botrytis Grey Rot",
+      "te": "బోట్రైటిస్ బూడిద కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Developing spikes and individual flower structures for grey woolly fungal growth",
+      "te": "ఎదుగుతున్న కంకులు మరియు పూల నిర్మాణాలలో బూడిద రంగు నూలు వంటి శిలీంధ్ర పెరుగుదల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Crucial stage during cyclonic rain windows in AP; immediately spray Carbendazim if continuous drizzle or high humidity strikes during flowering.",
+      "te": "ఆంధ్రప్రదేశ్‌లో తుఫాను వర్షాల సమయంలో ఇది కీలక దశ; పూత దశలో నిరంతర చిరుజల్లులు లేదా అధిక తేమ ఏర్పడితే వెంటనే కార్బెండజిమ్ పిచికారీ చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Safeguard emerging flower spikes from destructive grey mold.",
+      "te": "కొత్తగా వస్తున్న పూల కంకులను నష్టదాయకమైన బూడిద బూజు నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Examine developing flower spikes for soft, water-soaked tissue or grey woolly mold",
+        "te": "ఎదుగుతున్న పూల కంకులలో మెత్తని, నీటిమయమైన కణజాలం లేదా బూడిద రంగు నూలు బూజు కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Look for blackish frass or silk webbing around individual capsule joints",
+        "te": "గింజకాయ కీళ్ల చుట్టూ నల్లని పురుగు మలం లేదా పట్టు గూడు కోసం గమనించండి"
+      },
+      {
+        "en": "Ensure proper air circulation within the field rows by keeping weeds completely down",
+        "te": "కలుపును పూర్తిగా తొలగించి పొలం వరుసల్లో సరైన గాలి ప్రసరణను నిర్ధారించండి"
+      },
+      {
+        "en": "Prune away any heavily rotted individual spike tips to isolate healthy structures",
+        "te": "ఆరోగ్యకరమైన భాగాలను వేరు చేసేందుకు బాగా కుళ్లిన కంకి కొనలను కత్తిరించి తొలగించండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Castor",
+    "stage": {
+      "en": "Capsule_Development_Maturity",
+      "te": "గింజకాయ అభివృద్ధి మరియు పక్వ దశ"
+    },
+    "DASStart": 106,
+    "DASEnd": 160,
+    "primaryPest": {
+      "en": "Capsule Borer",
+      "te": "గింజకాయ తొలిచే పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Mealybugs",
+      "te": "పిండి పురుగులు"
+    },
+    "majorDisease": {
+      "en": "Alternaria Leaf Blight",
+      "te": "ఆల్టర్నేరియా ఆకు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Capsules showing internal frass or browning; concentric spots on top canopy leaves",
+      "te": "లోపల పురుగు మలం లేదా గోధుమ రంగు కనిపించే గింజకాయలు; పై ఆకులపై కేంద్రీకృత వలయ మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Perform sequential picking of matured spikes (racemes) as they dry out to safeguard oil quality and prevent capsule shattering.",
+      "te": "నూనె నాణ్యతను కాపాడేందుకు మరియు గింజలు రాలిపోకుండా ఉండేందుకు ఎండిన పక్వమైన కంకులను వరుసగా కోస్తూ ఉండండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Execute timely sequential harvesting of mature, dry spikes.",
+      "te": "పక్వానికి వచ్చి ఎండిన కంకులను సకాలంలో వరుసగా కోతకోయండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check maturing capsules for boreholes, internal frass, or premature drying",
+        "te": "పక్వానికి వస్తున్న గింజకాయలలో రంధ్రాలు, లోపలి పురుగు మలం లేదా ముందస్తు ఎండిపోవడం కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Scan upper canopy leaf surfaces for dark, concentric ring blight spots",
+        "te": "పై ఆకుల ఉపరితలంపై ముదురు రంగు కేంద్రీకృత వలయ ఎండు మచ్చల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Harvest fully dried main spikes manually to prevent capsule field shattering",
+        "te": "గింజలు పొలంలోనే రాలిపోకుండా పూర్తిగా ఎండిన ప్రధాన కంకులను చేతితో కోయండి"
+      },
+      {
+        "en": "Examine the bases of late-forming spikes for white, sticky insect clusters",
+        "te": "ఆలస్యంగా ఏర్పడుతున్న కంకుల అడుగుభాగంలో తెల్లని, జిగురుగా ఉండే పురుగుల గుంపుల కోసం పరిశీలించండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Castor",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 161,
+    "DASEnd": 220,
+    "primaryPest": {
+      "en": "Capsule Borer",
+      "te": "గింజకాయ తొలిచే పురుగు"
+    },
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": {
+      "en": "Remaining spikes for sequential drying and shattering risk",
+      "te": "మిగిలిన కంకులు వరుసగా ఎండటం మరియు గింజలు రాలిపోయే ప్రమాదం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Continue sequential picking as successive spikes mature; dry capsules well before shelling to avoid seed rot.",
+      "te": "వరుసగా పక్వానికి వస్తున్న కంకులను కోస్తూ ఉండండి; గింజలు కుళ్లిపోకుండా ఒలిచే ముందు గింజకాయలను బాగా ఎండబెట్టండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete sequential picking rounds and preserve seed oil quality.",
+      "te": "వరుస కోత రౌండ్లను పూర్తి చేసి గింజ నూనె నాణ్యతను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Pick fully dried main and secondary spikes in each round.",
+        "te": "ప్రతి రౌండ్‌లో పూర్తిగా ఎండిన ప్రధాన మరియు అనుబంధ కంకులను కోయండి."
+      },
+      {
+        "en": "Sun-dry harvested capsules before shelling and storage.",
+        "te": "ఒలిచే మరియు నిల్వ చేయడానికి ముందు కోసిన గింజకాయలను ఎండలో ఆరబెట్టండి."
+      },
+      {
+        "en": "Check late-forming spikes for residual borer damage before final clearing.",
+        "te": "చివరిగా పొలం క్లియర్ చేయడానికి ముందు ఆలస్యంగా ఏర్పడిన కంకుల్లో మిగిలిన పురుగు నష్టాన్ని పరిశీలించండి."
+      },
+      {
+        "en": "Clear field residue promptly to reduce pest carryover to the next season.",
+        "te": "వచ్చే సీజన్‌కు పురుగుల వ్యాప్తిని తగ్గించేందుకు పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 10,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Ensure proper sowing depth (2-3 cm), maintain adequate soil moisture, and avoid crust formation and waterlogging.",
+      "te": "సరైన విత్తే లోతు (2-3 సెం.మీ.) పాటించండి, తగినంత నేల తేమను కాపాడండి, నేల పెల్లలు కట్టడం మరియు నీరు నిలవడం జరగకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination and healthy seedling emergence.",
+      "te": "ఏకరీతి విత్తన మొలకెత్తడం మరియు ఆరోగ్యకరమైన నారు మొలకను సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the field.",
+        "te": "పొలం అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture for seed germination.",
+        "te": "విత్తనం మొలకెత్తడానికి తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Inspect field drainage to avoid water stagnation.",
+        "te": "నీరు నిలవకుండా ఉండేలా పొలం డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Seedling",
+      "te": "నారుమొక్క దశ"
+    },
+    "DASStart": 11,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Jassids",
+      "te": "ఆకుదూకే పురుగు (జాసిడ్స్)"
+    },
+    "secondaryPest": {
+      "en": "Thrips",
+      "te": "త్రిప్స్"
+    },
+    "majorDisease": {
+      "en": "Seedling Blight",
+      "te": "నారు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect young leaves and growing tips for sucking pest colonies and damping-off symptoms near the soil surface",
+      "te": "లేత ఆకులు మరియు పెరుగుతున్న కొనలలో రసం పీల్చే పురుగుల గుంపుల కోసం, నేల ఉపరితలం దగ్గర నారు కుళ్లు లక్షణాల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Complete gap filling early and avoid prolonged water stagnation.",
+      "te": "ఖాళీలను ముందుగానే నింపండి; ఎక్కువ కాలం నీరు నిలవకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Verify uniform crop emergence and achieve optimum plant population.",
+      "te": "ఏకరీతి పంట మొలకను నిర్ధారించి, సరైన మొక్కల సాంద్రతను సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Count emerged seedlings across different parts of the field.",
+        "te": "పొలంలోని వివిధ ప్రాంతాల్లో మొలకెత్తిన నారుమొక్కలను లెక్కించండి."
+      },
+      {
+        "en": "Perform gap filling wherever emergence is poor.",
+        "te": "మొలక తక్కువగా ఉన్న చోట్ల ఖాళీలను నింపండి."
+      },
+      {
+        "en": "Inspect for damping-off symptoms near the soil surface.",
+        "te": "నేల ఉపరితలం దగ్గర నారు కుళ్లు లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Check undersides of leaves for jassid and thrips colonies.",
+        "te": "ఆకుల అడుగుభాగంలో జాసిడ్ మరియు త్రిప్స్ పురుగుల గుంపుల కోసం పరిశీలించండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Vegetative Growth",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 45,
+    "primaryPest": {
+      "en": "Jassids",
+      "te": "ఆకుదూకే పురుగు (జాసిడ్స్)"
+    },
+    "secondaryPest": {
+      "en": "Whitefly",
+      "te": "తెల్లదోమ"
+    },
+    "majorDisease": {
+      "en": "Bacterial Blight",
+      "te": "బాక్టీరియా ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect leaf undersides for jassid hopperburn and whitefly nymphs, and check leaf margins for angular water-soaked lesions",
+      "te": "ఆకుల అడుగుభాగంలో జాసిడ్ హాపర్‌బర్న్ మరియు తెల్లదోమ పిల్ల పురుగుల కోసం, ఆకుల అంచుల్లో కోణాకార నీటిమయమైన మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Control sucking pests only when economic threshold levels are reached; avoid excess nitrogen.",
+      "te": "ఆర్థిక నష్ట స్థాయిని చేరుకున్నప్పుడు మాత్రమే రసం పీల్చే పురుగులను నియంత్రించండి; అధిక నత్రజని వాడకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect rapid vegetative growth and build a healthy canopy.",
+      "te": "వేగవంతమైన పెరుగుదలను రక్షించి, ఆరోగ్యకరమైన ఆకుపందిరిని నిర్మించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Monitor leaf undersides for jassid and whitefly populations.",
+        "te": "ఆకుల అడుగుభాగంలో జాసిడ్ మరియు తెల్లదోమ సంఖ్యను గమనించండి."
+      },
+      {
+        "en": "Inspect leaves for angular, water-soaked bacterial blight lesions.",
+        "te": "ఆకులలో కోణాకార, నీటిమయమైన బాక్టీరియా ఎండు తెగులు మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Carry out intercultivation, weeding and earthing-up operations.",
+        "te": "అంతరకృషి, కలుపు తీయడం మరియు మట్టి ఎగదోయడం వంటి పనులు చేపట్టండి."
+      },
+      {
+        "en": "Apply nitrogen top dressing as recommended for the stage.",
+        "te": "ఈ దశకు సిఫారసు చేసిన విధంగా నత్రజని పైపాటుగా వేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Squaring",
+      "te": "మొగ్గ దశ"
+    },
+    "DASStart": 46,
+    "DASEnd": 60,
+    "primaryPest": {
+      "en": "Spotted Bollworm",
+      "te": "మచ్చల కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Tobacco Caterpillar",
+      "te": "పొగాకు లద్దె పురుగు"
+    },
+    "majorDisease": {
+      "en": "Grey Mildew",
+      "te": "బూడిద బూజు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect squares for shedding and boring symptoms, and check lower leaves for greyish powdery patches",
+      "te": "మొగ్గలు రాలిపోవడం మరియు తొలుచుకుపోయిన లక్షణాల కోసం, కింది ఆకులలో బూడిద రంగు పొడి మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid moisture stress at square formation; monitor square retention closely.",
+      "te": "మొగ్గ ఏర్పడే సమయంలో తేమ లోపం లేకుండా చూసుకోండి; మొగ్గలు నిలిచి ఉండటాన్ని జాగ్రత్తగా గమనించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Maximize square formation and retention ahead of flowering.",
+      "te": "పూత దశకు ముందు మొగ్గల ఏర్పాటు మరియు నిలుపుదలను గరిష్టం చేయండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Count squares per plant and check for shedding.",
+        "te": "ప్రతి మొక్కకు మొగ్గల సంఖ్యను లెక్కించి, రాలిపోవడాన్ని పరిశీలించండి."
+      },
+      {
+        "en": "Inspect shed squares for larval entry holes.",
+        "te": "రాలిన మొగ్గలలో లార్వా చొచ్చుకుపోయిన రంధ్రాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Scout lower canopy leaves for grey mildew patches.",
+        "te": "కింది ఆకులలో బూడిద బూజు మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Ensure balanced potassium and boron nutrition.",
+        "te": "సమతుల్య పొటాషియం మరియు బోరాన్ పోషకాలను అందించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Flowering",
+      "te": "పూత దశ"
+    },
+    "DASStart": 61,
+    "DASEnd": 90,
+    "primaryPest": {
+      "en": "Pink Bollworm",
+      "te": "గులాబీ రంగు కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "American Bollworm",
+      "te": "అమెరికన్ కాయతొలుచు పురుగు"
+    },
+    "majorDisease": {
+      "en": "Alternaria Leaf Spot",
+      "te": "ఆల్టర్నేరియా ఆకుమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect flowers for rosette-shaped petals and young bolls for entry holes; check leaves for circular brown spots",
+      "te": "పూలలో గులాబీ ఆకారపు రేకుల కోసం, లేత కాయలలో రంధ్రాల కోసం పరిశీలించండి; ఆకులలో గుండ్రని గోధుమ రంగు మచ్చల కోసం గమనించండి"
+    },
+    "precautions": {
+      "en": "Maintain adequate soil moisture during flowering; avoid indiscriminate insecticide use that harms pollinators.",
+      "te": "పూత దశలో తగినంత నేల తేమను కాపాడండి; పరాగసంపర్క కీటకాలకు హాని చేసే విచక్షణారహిత పురుగుమందుల వాడకాన్ని నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Secure healthy flowering and protect early boll set from bollworm damage.",
+      "te": "ఆరోగ్యకరమైన పూతను కాపాడి, తొలిదశ కాయలను కాయతొలుచు పురుగుల నష్టం నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect flowers for rosette petals indicating pink bollworm activity.",
+        "te": "గులాబీ రంగు కాయతొలుచు పురుగు కదలికను సూచించే గులాబీ ఆకారపు రేకుల కోసం పూలను పరిశీలించండి."
+      },
+      {
+        "en": "Cut open a sample of young bolls to check for larval damage.",
+        "te": "లార్వా నష్టాన్ని పరిశీలించేందుకు కొన్ని లేత కాయలను కోసి చూడండి."
+      },
+      {
+        "en": "Scout leaves for Alternaria leaf spot lesions.",
+        "te": "ఆల్టర్నేరియా ఆకుమచ్చ తెగులు లక్షణాల కోసం ఆకులను పరిశీలించండి."
+      },
+      {
+        "en": "Install or monitor pheromone traps for bollworm moth activity.",
+        "te": "కాయతొలుచు పురుగు రెక్కల పురుగుల కదలికను గమనించేందుకు ఫెరమోన్ ఎరలను ఏర్పాటు చేయండి లేదా పరిశీలించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Boll Development",
+      "te": "కాయ అభివృద్ధి దశ"
+    },
+    "DASStart": 91,
+    "DASEnd": 130,
+    "primaryPest": {
+      "en": "Pink Bollworm",
+      "te": "గులాబీ రంగు కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Stink Bugs",
+      "te": "దుర్గంధ నల్లులు"
+    },
+    "majorDisease": {
+      "en": "Boll Rot",
+      "te": "కాయ కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Cut open developing bolls to check for larval tunneling and inspect bolls for rot symptoms",
+      "te": "లార్వా తొలుచుకుపోవడాన్ని పరిశీలించేందుకు ఎదుగుతున్న కాయలను కోసి చూడండి; కాయ కుళ్లు లక్షణాల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid moisture stress during boll development; ensure timely drainage.",
+      "te": "కాయ అభివృద్ధి దశలో తేమ లోపం లేకుండా చూసుకోండి; సకాలంలో నీటి పారుదల ఏర్పాటు చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect developing bolls and maintain plant health for maximum boll retention.",
+      "te": "ఎదుగుతున్న కాయలను రక్షించి, గరిష్ట కాయల నిలుపుదల కోసం మొక్క ఆరోగ్యాన్ని కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Cut open a sample of bolls to check for pink bollworm larvae.",
+        "te": "గులాబీ రంగు కాయతొలుచు పురుగు లార్వాల కోసం కొన్ని కాయలను కోసి చూడండి."
+      },
+      {
+        "en": "Inspect developing bolls for rot symptoms.",
+        "te": "ఎదుగుతున్న కాయలలో కుళ్లు లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Maintain consistent irrigation to avoid boll shedding.",
+        "te": "కాయలు రాలిపోకుండా ఉండేందుకు క్రమబద్ధమైన నీటిపారుదల కొనసాగించండి."
+      },
+      {
+        "en": "Remove and destroy severely infested bolls.",
+        "te": "తీవ్రంగా పురుగు సోకిన కాయలను తొలగించి నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Boll Maturation and Bursting",
+      "te": "కాయ పక్వం మరియు పగిలే దశ"
+    },
+    "DASStart": 131,
+    "DASEnd": 160,
+    "primaryPest": {
+      "en": "Pink Bollworm",
+      "te": "గులాబీ రంగు కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Cotton Stainers",
+      "te": "పత్తి మరక పురుగులు"
+    },
+    "majorDisease": {
+      "en": "Boll Rot",
+      "te": "కాయ కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect opening bolls for lint staining, rot symptoms, and residual bollworm damage",
+      "te": "పగులుతున్న కాయలలో దూది మరకల కోసం, కుళ్లు లక్షణాల కోసం, మిగిలిన కాయతొలుచు పురుగు నష్టం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid excess irrigation near maturity; ensure timely picking to reduce lint staining and pest carryover.",
+      "te": "పక్వ దశ దగ్గరపడుతున్నప్పుడు అధిక నీటిపారుదల నివారించండి; దూది మరకలు మరియు పురుగుల వ్యాప్తిని తగ్గించేందుకు సకాలంలో ఏరండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Ensure clean boll opening and protect lint quality.",
+      "te": "శుభ్రమైన కాయ పగుళ్లను నిర్ధారించి, దూది నాణ్యతను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect opened bolls for lint staining or rot symptoms.",
+        "te": "పగిలిన కాయలలో దూది మరకలు లేదా కుళ్లు లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Check for cotton stainer bug clusters near open bolls.",
+        "te": "పగిలిన కాయల దగ్గర పత్తి మరక పురుగుల గుంపుల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Time irrigation cut-off to support uniform boll bursting.",
+        "te": "ఏకరీతి కాయ పగుళ్లకు తోడ్పడేలా నీటిపారుదలను సకాలంలో నిలిపివేయండి."
+      },
+      {
+        "en": "Destroy heavily damaged bolls.",
+        "te": "తీవ్రంగా దెబ్బతిన్న కాయలను నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cotton",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 161,
+    "DASEnd": 200,
+    "primaryPest": {
+      "en": "Pink Bollworm",
+      "te": "గులాబీ రంగు కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": {
+      "en": "Check residual bolls and field trash for surviving pink bollworm larvae",
+      "te": "మిగిలిన కాయలు మరియు పొలంలోని వ్యర్థాలలో బతికున్న గులాబీ రంగు కాయతొలుచు పురుగు లార్వాల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Pick only fully opened, dry bolls; destroy crop residue promptly to break the pink bollworm cycle.",
+      "te": "పూర్తిగా పగిలిన, ఎండిన కాయలను మాత్రమే ఏరండి; గులాబీ రంగు కాయతొలుచు పురుగు జీవన చక్రాన్ని విచ్ఛిన్నం చేసేందుకు పంట అవశేషాలను వెంటనే నాశనం చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete timely picking and prevent carryover pest buildup.",
+      "te": "సకాలంలో ఏరడం పూర్తి చేసి, తదుపరి సీజన్‌కు పురుగుల వ్యాప్తిని నివారించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Pick mature, dry bolls in multiple rounds as they open.",
+        "te": "పక్వానికి వచ్చి ఎండిన కాయలను అవి పగిలినప్పుడు వరుస రౌండ్లలో ఏరండి."
+      },
+      {
+        "en": "Segregate stained or damaged lint separately.",
+        "te": "మరకలు పడిన లేదా దెబ్బతిన్న దూదిని వేరుగా విభజించండి."
+      },
+      {
+        "en": "Destroy cotton stalks immediately after final picking to break the pink bollworm life cycle.",
+        "te": "గులాబీ రంగు కాయతొలుచు పురుగు జీవన చక్రాన్ని విచ్ఛిన్నం చేసేందుకు చివరి కోత తర్వాత వెంటనే పత్తి కాడలను నాశనం చేయండి."
+      },
+      {
+        "en": "Avoid storing crop residue near the field.",
+        "te": "పంట అవశేషాలను పొలం దగ్గర నిల్వ చేయకుండా చూసుకోండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 6,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Ensure proper sowing depth (4-5 cm), maintain adequate soil moisture, and avoid waterlogging.",
+      "te": "సరైన విత్తే లోతు (4-5 సెం.మీ.) పాటించండి, తగినంత నేల తేమను కాపాడండి, నీరు నిలవకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Establish uniform crop germination and healthy seed emergence.",
+      "te": "ఏకరీతి పంట మొలకెత్తడం మరియు ఆరోగ్యకరమైన విత్తన మొలకను సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the field.",
+        "te": "పొలం అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture for seed germination.",
+        "te": "విత్తనం మొలకెత్తడానికి తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Inspect field drainage to avoid water stagnation.",
+        "te": "నీరు నిలవకుండా ఉండేలా పొలం డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Seedling",
+      "te": "నారుమొక్క దశ"
+    },
+    "DASStart": 7,
+    "DASEnd": 14,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": {
+      "en": "Seedling Blight",
+      "te": "నారు ఎండు తెగులు"
+    },
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Complete gap filling early and avoid prolonged water stagnation.",
+      "te": "ఖాళీలను ముందుగానే నింపండి; ఎక్కువ కాలం నీరు నిలవకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Verify uniform crop emergence and achieve optimum plant population.",
+      "te": "ఏకరీతి పంట మొలకను నిర్ధారించి, సరైన మొక్కల సాంద్రతను సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Count emerged seedlings across different parts of the field.",
+        "te": "పొలంలోని వివిధ ప్రాంతాల్లో మొలకెత్తిన నారుమొక్కలను లెక్కించండి."
+      },
+      {
+        "en": "Perform gap filling wherever emergence is poor.",
+        "te": "మొలక తక్కువగా ఉన్న చోట్ల ఖాళీలను నింపండి."
+      },
+      {
+        "en": "Inspect for damping-off symptoms near the soil surface.",
+        "te": "నేల ఉపరితలం దగ్గర నారు కుళ్లు లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Break soil crust if seedling emergence is affected.",
+        "te": "నారు మొలకెత్తడం ప్రభావితమైతే నేల పెల్లలను విరగగొట్టండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": true,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Early Growth",
+      "te": "తొలిదశ పెరుగుదల"
+    },
+    "DASStart": 15,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Fall Armyworm",
+      "te": "కత్తెర పురుగు (ఫాల్ ఆర్మీవార్మ్)"
+    },
+    "secondaryPest": {
+      "en": "Grasshoppers",
+      "te": "మిడతలు"
+    },
+    "majorDisease": {
+      "en": "Seedling Blight",
+      "te": "నారు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect central whorl and young leaves for pinholes and egg masses",
+      "te": "మధ్య సుడి మరియు లేత ఆకులలో సూదిరంధ్రాలు మరియు గుడ్ల సముదాయాల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Keep the field weed-free and begin regular crop inspection.",
+      "te": "పొలాన్ని కలుపు లేకుండా ఉంచండి; క్రమం తప్పకుండా పంటను పరిశీలించడం మొదలుపెట్టండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Detect early insect infestation before economic damage begins.",
+      "te": "ఆర్థిక నష్టం మొదలయ్యేలోపు తొలిదశ పురుగుల ఉనికిని గుర్తించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect central whorls for pinhole feeding symptoms.",
+        "te": "మధ్య సుడులలో సూదిరంధ్ర తినడం లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Look beneath leaves for Fall Armyworm egg masses.",
+        "te": "కత్తెర పురుగు గుడ్ల సముదాయాల కోసం ఆకుల అడుగుభాగంలో గమనించండి."
+      },
+      {
+        "en": "Remove weeds from field borders.",
+        "te": "పొలం అంచుల్లోని కలుపు మొక్కలను తొలగించండి."
+      },
+      {
+        "en": "Apply first nitrogen top dressing if recommended.",
+        "te": "సిఫారసు చేసినట్లయితే మొదటి నత్రజని పైపాటు వేయండి."
+      }
+    ],
+    "reportMode": "EARLY_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Vegetative Growth",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 42,
+    "primaryPest": {
+      "en": "Fall Armyworm",
+      "te": "కత్తెర పురుగు (ఫాల్ ఆర్మీవార్మ్)"
+    },
+    "secondaryPest": {
+      "en": "Stem Borer",
+      "te": "కాండం తొలుచు పురుగు"
+    },
+    "majorDisease": {
+      "en": "Turcicum Leaf Blight",
+      "te": "టర్సికమ్ ఆకు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect whorls for frass, ragged feeding, and lower leaves for disease lesions",
+      "te": "సుడులలో పురుగు మలం, చిరిగిన తినడం లక్షణాల కోసం, కింది ఆకులలో తెగులు మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Control pests only when economic threshold levels are reached.",
+      "te": "ఆర్థిక నష్ట స్థాయిని చేరుకున్నప్పుడు మాత్రమే పురుగులను నియంత్రించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect rapid vegetative growth and maintain a healthy canopy.",
+      "te": "వేగవంతమైన పెరుగుదలను రక్షించి, ఆరోగ్యకరమైన ఆకుపందిరిని కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Monitor whorl damage and larval activity.",
+        "te": "సుడి నష్టం మరియు లార్వా కదలికను గమనించండి."
+      },
+      {
+        "en": "Inspect lower leaves for early blight symptoms.",
+        "te": "కింది ఆకులలో తొలిదశ ఎండు తెగులు లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Carry out earthing-up operations.",
+        "te": "మట్టి ఎగదోసే పనులు చేపట్టండి."
+      },
+      {
+        "en": "Apply second split nitrogen application as recommended.",
+        "te": "సిఫారసు చేసిన విధంగా రెండవ దఫా నత్రజని వేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Pre-Flowering",
+      "te": "పూత పూర్వ దశ"
+    },
+    "DASStart": 43,
+    "DASEnd": 55,
+    "primaryPest": {
+      "en": "Fall Armyworm",
+      "te": "కత్తెర పురుగు (ఫాల్ ఆర్మీవార్మ్)"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Turcicum Leaf Blight",
+      "te": "టర్సికమ్ ఆకు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Monitor upper whorls, expanding leaves, and lower canopy for disease development",
+      "te": "పై సుడులు, విచ్చుకుంటున్న ఆకులు మరియు కింది ఆకుపందిరిలో తెగులు అభివృద్ధి కోసం గమనించండి"
+    },
+    "precautions": {
+      "en": "Maintain adequate soil moisture and avoid prolonged waterlogging.",
+      "te": "తగినంత నేల తేమను కాపాడండి; ఎక్కువ కాలం నీరు నిలవకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Prepare the crop for healthy tassel emergence.",
+      "te": "ఆరోగ్యకరమైన పూరేకుల ఆవిర్భావానికి పంటను సిద్ధం చేయండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect upper whorls for active caterpillar feeding.",
+        "te": "పై సుడులలో చురుకైన లద్దె పురుగు తినడాన్ని పరిశీలించండి."
+      },
+      {
+        "en": "Monitor lower leaves for elongated blight lesions.",
+        "te": "కింది ఆకులలో పొడవైన ఎండు తెగులు మచ్చల కోసం గమనించండి."
+      },
+      {
+        "en": "Maintain field sanitation and weed control.",
+        "te": "పొలం పరిశుభ్రతను మరియు కలుపు నియంత్రణను కాపాడండి."
+      },
+      {
+        "en": "Ensure sufficient moisture before flowering.",
+        "te": "పూత దశకు ముందు తగినంత తేమను నిర్ధారించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Flowering",
+      "te": "పూత దశ"
+    },
+    "DASStart": 56,
+    "DASEnd": 75,
+    "primaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "secondaryPest": {
+      "en": "Fall Armyworm",
+      "te": "కత్తెర పురుగు (ఫాల్ ఆర్మీవార్మ్)"
+    },
+    "majorDisease": {
+      "en": "Banded Leaf and Sheath Blight",
+      "te": "చారల ఆకు మరియు తొడుగు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect tassels, silk and lower leaf sheaths for insects and disease symptoms",
+      "te": "పూరేకులు, పట్టు దారాలు మరియు కింది ఆకు తొడుగులలో పురుగులు మరియు తెగులు లక్షణాల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Ensure good field drainage and avoid prolonged waterlogging during flowering.",
+      "te": "పూత దశలో మంచి నీటి పారుదలను నిర్ధారించండి; ఎక్కువ కాలం నీరు నిలవకుండా చూసుకోండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Ensure successful pollination and protect tassel and silk health.",
+      "te": "విజయవంతమైన పరాగసంపర్కాన్ని నిర్ధారించి, పూరేకులు మరియు పట్టు దారాల ఆరోగ్యాన్ని కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect tassels and fresh silks for aphid colonies.",
+        "te": "పూరేకులు మరియు తాజా పట్టు దారాలలో పేనుబంక గుంపుల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Monitor lower leaf sheaths for banded blight symptoms.",
+        "te": "కింది ఆకు తొడుగులలో చారల ఎండు తెగులు లక్షణాల కోసం గమనించండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture during flowering.",
+        "te": "పూత దశలో తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Remove severely infected plant parts if necessary.",
+        "te": "అవసరమైతే తీవ్రంగా తెగులు సోకిన మొక్క భాగాలను తొలగించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Grain Filling",
+      "te": "గింజ నిండే దశ"
+    },
+    "DASStart": 76,
+    "DASEnd": 95,
+    "primaryPest": {
+      "en": "Cob Borer",
+      "te": "కంకి తొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Termites",
+      "te": "చెదపురుగులు"
+    },
+    "majorDisease": {
+      "en": "Charcoal Rot",
+      "te": "బొగ్గు కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect developing cobs and lower stalk region",
+      "te": "ఎదుగుతున్న కంకులు మరియు కింది కాండం ప్రాంతంలో పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid moisture stress during grain filling and maintain plant health until maturity.",
+      "te": "గింజ నిండే దశలో తేమ లోపం లేకుండా చూసుకోండి; పక్వానికి వచ్చేవరకు మొక్క ఆరోగ్యాన్ని కాపాడండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Promote healthy grain filling and protect developing cobs.",
+      "te": "ఆరోగ్యకరమైన గింజ నిండటాన్ని ప్రోత్సహించి, ఎదుగుతున్న కంకులను రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect cobs for entry holes and larval feeding.",
+        "te": "కంకులలో రంధ్రాలు మరియు లార్వా తినడం కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Monitor stalks for charcoal rot symptoms.",
+        "te": "కాండంలో బొగ్గు కుళ్లు తెగులు లక్షణాల కోసం గమనించండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture until physiological maturity.",
+        "te": "శారీరక పక్వం వచ్చేవరకు తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Remove heavily damaged cobs from the field.",
+        "te": "తీవ్రంగా దెబ్బతిన్న కంకులను పొలం నుండి తొలగించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Maize",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 96,
+    "DASEnd": 115,
+    "primaryPest": {
+      "en": "Cob Borer",
+      "te": "కంకి తొలుచు పురుగు"
+    },
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": {
+      "en": "Inspect cobs for maturity and remaining pest damage",
+      "te": "కంకుల పక్వత మరియు మిగిలిన పురుగు నష్టం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Harvest at physiological maturity and dry grain properly before storage.",
+      "te": "శారీరక పక్వ దశలో కోత కోయండి; నిల్వ చేయడానికి ముందు గింజలను సరిగ్గా ఆరబెట్టండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Harvest at the correct maturity and minimize post-harvest losses.",
+      "te": "సరైన పక్వ దశలో కోత కోసి, కోత అనంతర నష్టాలను తగ్గించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Harvest mature cobs when grain moisture reaches the recommended level.",
+        "te": "గింజల తేమ సిఫారసు చేసిన స్థాయికి చేరినప్పుడు పక్వానికి వచ్చిన కంకులను కోయండి."
+      },
+      {
+        "en": "Dry harvested cobs thoroughly before shelling and storage.",
+        "te": "ఒలిచే మరియు నిల్వ చేయడానికి ముందు కోసిన కంకులను బాగా ఆరబెట్టండి."
+      },
+      {
+        "en": "Separate damaged cobs from healthy produce.",
+        "te": "దెబ్బతిన్న కంకులను ఆరోగ్యకరమైన దిగుబడి నుండి వేరు చేయండి."
+      },
+      {
+        "en": "Destroy crop residues to reduce pest carryover.",
+        "te": "పురుగుల వ్యాప్తిని తగ్గించేందుకు పంట అవశేషాలను నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 8,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Sow treated seed in a well-drained nursery bed at shallow depth; maintain light, frequent irrigation to keep the seedbed moist without waterlogging.",
+      "te": "నీరు ఇంకే నారుమడిలో శుద్ధి చేసిన విత్తనాన్ని తక్కువ లోతులో విత్తండి; నారుమడి తడిగా ఉండేలా, నీరు నిలవకుండా తేలికపాటి, తరచుగా నీటిపారుదల చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination in the nursery bed.",
+      "te": "నారుమడిలో ఏకరీతి విత్తన మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the nursery bed.",
+        "te": "నారుమడి అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate moisture for seed germination using light sprinkling.",
+        "te": "తేలికపాటి తుంపర నీటిపారుదలతో విత్తనం మొలకెత్తడానికి తగినంత తేమను కాపాడండి."
+      },
+      {
+        "en": "Provide light shade over the nursery bed to protect tender sprouts.",
+        "te": "లేత మొలకలను రక్షించేందుకు నారుమడిపై తేలికపాటి నీడ ఏర్పాటు చేయండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Nursery / Seedling",
+      "te": "నారుమడి / నారుమొక్క దశ"
+    },
+    "DASStart": 9,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Whitefly",
+      "te": "తెల్లదోమ"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Damping Off",
+      "te": "నారు కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect the base of seedling stems for water-soaked collar rot and check leaf undersides for whitefly and aphid colonies",
+      "te": "నారుమొక్కల కాండం అడుగుభాగంలో నీటిమయమైన మెడకుళ్లు లక్షణాల కోసం, ఆకుల అడుగుభాగంలో తెల్లదోమ మరియు పేనుబంక గుంపుల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid overcrowding and excess moisture in the nursery bed; use yellow sticky traps to monitor whitefly buildup.",
+      "te": "నారుమడిలో మొక్కలు గుమిగూడకుండా, అధిక తేమ లేకుండా చూసుకోండి; తెల్లదోమ సంఖ్యను గమనించేందుకు పసుపు జిగురు ఎరలను వాడండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Raise healthy, disease-free seedlings ready for transplanting.",
+      "te": "నాటడానికి సిద్ధమైన ఆరోగ్యకరమైన, తెగులు రహిత నారుమొక్కలను పెంచండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check seedling stem bases for water-soaked collar rot lesions.",
+        "te": "నారుమొక్కల కాండం అడుగుభాగంలో నీటిమయమైన మెడకుళ్లు మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Inspect leaf undersides for whitefly nymphs and aphid colonies.",
+        "te": "ఆకుల అడుగుభాగంలో తెల్లదోమ పిల్ల పురుగులు మరియు పేనుబంక గుంపుల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Thin out overcrowded seedlings to improve air circulation.",
+        "te": "గాలి ప్రసరణను మెరుగుపరచేందుకు గుమిగూడిన నారుమొక్కలను పలచన చేయండి."
+      },
+      {
+        "en": "Harden seedlings gradually before transplanting.",
+        "te": "నాటడానికి ముందు నారుమొక్కలను క్రమంగా గట్టిపరచండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Vegetative Growth",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 40,
+    "primaryPest": {
+      "en": "Whitefly",
+      "te": "తెల్లదోమ"
+    },
+    "secondaryPest": {
+      "en": "Leaf Miner",
+      "te": "ఆకు తొలిచే పురుగు"
+    },
+    "majorDisease": {
+      "en": "Tomato Leaf Curl Virus",
+      "te": "టమాటో ఆకు ముడత వైరస్"
+    },
+    "scoutingFocus": {
+      "en": "Inspect top leaves for upward curling, crinkling and yellowing, and check for whitefly adults on undersides",
+      "te": "పై ఆకులలో పైకి ముడుచుకోవడం, ముడతలు మరియు పసుపు రంగు మారడం కోసం, ఆకుల అడుగుభాగంలో తెల్లదోమ పెద్ద పురుగుల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Rogue out and destroy virus-infected plants immediately; manage whitefly populations to reduce virus spread.",
+      "te": "వైరస్ సోకిన మొక్కలను వెంటనే పీకి నాశనం చేయండి; వైరస్ వ్యాప్తిని తగ్గించేందుకు తెల్లదోమ సంఖ్యను నియంత్రించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect young plants from leaf curl virus and support vigorous canopy growth.",
+      "te": "లేత మొక్కలను ఆకు ముడత వైరస్ నుండి రక్షించి, ధృడమైన ఆకుపందిరి పెరుగుదలను ప్రోత్సహించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect top leaves for curling, crinkling or yellowing symptoms.",
+        "te": "పై ఆకులలో ముడుచుకోవడం, ముడతలు లేదా పసుపు రంగు మారడం లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Monitor leaf undersides for whitefly adults and leaf miner trails.",
+        "te": "ఆకుల అడుగుభాగంలో తెల్లదోమ పెద్ద పురుగులు మరియు ఆకు తొలిచే పురుగు గీతల కోసం గమనించండి."
+      },
+      {
+        "en": "Rogue out and remove any virus-infected plants from the field.",
+        "te": "వైరస్ సోకిన మొక్కలను పొలం నుండి పీకి తొలగించండి."
+      },
+      {
+        "en": "Provide staking support as plants begin to grow taller.",
+        "te": "మొక్కలు ఎత్తుగా పెరగడం మొదలుపెట్టినప్పుడు కర్రల ఆసరా ఏర్పాటు చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Flowering",
+      "te": "పూత దశ"
+    },
+    "DASStart": 41,
+    "DASEnd": 55,
+    "primaryPest": {
+      "en": "Fruit Borer",
+      "te": "కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Thrips",
+      "te": "త్రిప్స్"
+    },
+    "majorDisease": {
+      "en": "Early Blight",
+      "te": "తొలిదశ ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect flower clusters for borer moth eggs and lower leaves for concentric-ringed brown spots",
+      "te": "పూల గుత్తులలో కాయతొలుచు పురుగు గుడ్ల కోసం, కింది ఆకులలో కేంద్రీకృత వలయాలు గల గోధుమ రంగు మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Install pheromone traps for fruit borer moths; avoid overhead irrigation that favours early blight spread.",
+      "te": "కాయతొలుచు పురుగు రెక్కల పురుగుల కోసం ఫెరమోన్ ఎరలను ఏర్పాటు చేయండి; తొలిదశ ఎండు తెగులు వ్యాప్తికి దోహదపడే పైనుండి నీటిపారుదలను నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Secure healthy flowering and protect early fruit set from borer damage.",
+      "te": "ఆరోగ్యకరమైన పూతను కాపాడి, తొలిదశ కాయలను తొలుచు పురుగు నష్టం నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect flower clusters and young fruit for borer egg masses and entry holes.",
+        "te": "పూల గుత్తులు మరియు లేత కాయలలో తొలుచు పురుగు గుడ్ల సముదాయాలు మరియు రంధ్రాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Scout lower leaves for concentric-ringed early blight lesions.",
+        "te": "కింది ఆకులలో కేంద్రీకృత వలయాలు గల తొలిదశ ఎండు తెగులు మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Install or monitor pheromone traps for fruit borer moth activity.",
+        "te": "కాయతొలుచు పురుగు రెక్కల పురుగుల కదలికను గమనించేందుకు ఫెరమోన్ ఎరలను ఏర్పాటు చేయండి లేదా పరిశీలించండి."
+      },
+      {
+        "en": "Avoid indiscriminate insecticide use that harms pollinators during flowering.",
+        "te": "పూత దశలో పరాగసంపర్క కీటకాలకు హాని చేసే విచక్షణారహిత పురుగుమందుల వాడకాన్ని నివారించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Fruit Development",
+      "te": "కాయ అభివృద్ధి దశ"
+    },
+    "DASStart": 56,
+    "DASEnd": 80,
+    "primaryPest": {
+      "en": "Fruit Borer",
+      "te": "కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Mites",
+      "te": "పురుగు నల్లులు (మైట్స్)"
+    },
+    "majorDisease": {
+      "en": "Late Blight",
+      "te": "చివరిదశ ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Cut open a sample of developing fruits to check for internal borer damage and inspect leaves for water-soaked blight patches",
+      "te": "లోపలి తొలుచు పురుగు నష్టాన్ని పరిశీలించేందుకు కొన్ని ఎదుగుతున్న కాయలను కోసి చూడండి; ఆకులలో నీటిమయమైన ఎండు తెగులు మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Ensure good field drainage and avoid moisture stress during fruit development; spray protectant fungicide promptly if humid, cloudy weather favours late blight.",
+      "te": "కాయ అభివృద్ధి దశలో మంచి నీటి పారుదలను నిర్ధారించి, తేమ లోపం లేకుండా చూసుకోండి; చివరిదశ ఎండు తెగులుకు అనుకూలమైన తేమ, మేఘావృత వాతావరణం ఉంటే వెంటనే రక్షక శిలీంధ్రనాశినిని పిచికారీ చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect developing fruits from borer damage and control late blight spread.",
+      "te": "ఎదుగుతున్న కాయలను తొలుచు పురుగు నష్టం నుండి రక్షించి, చివరిదశ ఎండు తెగులు వ్యాప్తిని నియంత్రించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Cut open a sample of fruits to check for internal borer larvae.",
+        "te": "లోపలి తొలుచు పురుగు లార్వాల కోసం కొన్ని కాయలను కోసి చూడండి."
+      },
+      {
+        "en": "Inspect leaves and stems for water-soaked late blight lesions.",
+        "te": "ఆకులు మరియు కాండంలో నీటిమయమైన చివరిదశ ఎండు తెగులు మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Check leaf undersides for fine webbing indicating mite activity.",
+        "te": "పురుగు నల్లుల కదలికను సూచించే సన్నని గూడు కోసం ఆకుల అడుగుభాగంలో పరిశీలించండి."
+      },
+      {
+        "en": "Remove and destroy heavily infested or infected fruits.",
+        "te": "తీవ్రంగా పురుగు లేదా తెగులు సోకిన కాయలను తొలగించి నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Fruit Maturation and Ripening",
+      "te": "కాయ పక్వం మరియు పండే దశ"
+    },
+    "DASStart": 81,
+    "DASEnd": 100,
+    "primaryPest": {
+      "en": "Fruit Borer",
+      "te": "కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Fruit Flies",
+      "te": "పండు ఈగలు"
+    },
+    "majorDisease": {
+      "en": "Anthracnose Fruit Rot",
+      "te": "ఆంత్రాక్నోస్ కాయకుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect ripening fruits for sunken circular rot spots and fruit fly sting marks",
+      "te": "పండుతున్న కాయలలో లోతుకుపోయిన గుండ్రని కుళ్లు మచ్చలు మరియు పండు ఈగల గుచ్చిన గుర్తుల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid excess irrigation near maturity; ensure timely picking to reduce fruit rot and pest carryover.",
+      "te": "పక్వ దశ దగ్గరపడుతున్నప్పుడు అధిక నీటిపారుదల నివారించండి; కాయకుళ్లు మరియు పురుగుల వ్యాప్తిని తగ్గించేందుకు సకాలంలో కోతకోయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Ensure clean fruit ripening and protect harvest quality.",
+      "te": "శుభ్రమైన కాయ పండటాన్ని నిర్ధారించి, కోత నాణ్యతను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect ripening fruits for sunken rot spots or fruit fly sting marks.",
+        "te": "పండుతున్న కాయలలో లోతుకుపోయిన కుళ్లు మచ్చలు లేదా పండు ఈగల గుచ్చిన గుర్తుల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Set up fruit fly traps around the field borders.",
+        "te": "పొలం అంచుల చుట్టూ పండు ఈగల ఎరలను ఏర్పాటు చేయండి."
+      },
+      {
+        "en": "Time irrigation carefully to avoid fruit cracking near maturity.",
+        "te": "పక్వ దశలో కాయలు పగలకుండా ఉండేలా నీటిపారుదలను జాగ్రత్తగా సమయపాలన చేయండి."
+      },
+      {
+        "en": "Remove and destroy fallen or rotted fruits from the field.",
+        "te": "పొలంలో పడిపోయిన లేదా కుళ్లిన కాయలను తొలగించి నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Tomato",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 101,
+    "DASEnd": 140,
+    "primaryPest": {
+      "en": "Fruit Borer",
+      "te": "కాయతొలుచు పురుగు"
+    },
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": {
+      "en": "Check remaining fruit clusters for sequential ripening and residual borer or rot damage",
+      "te": "మిగిలిన కాయ గుత్తులు వరుసగా పండటం మరియు మిగిలిన తొలుచు పురుగు లేదా కుళ్లు నష్టం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Continue sequential picking as successive fruit clusters ripen; handle fruits gently to avoid bruising and destroy crop residue promptly after final harvest.",
+      "te": "వరుసగా పండుతున్న కాయ గుత్తులను కోస్తూ ఉండండి; కాయలు నలగకుండా జాగ్రత్తగా చేతపట్టండి; చివరి కోత తర్వాత పంట అవశేషాలను వెంటనే నాశనం చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete sequential picking rounds and preserve fruit quality.",
+      "te": "వరుస కోత రౌండ్లను పూర్తి చేసి కాయ నాణ్యతను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Pick fully ripened fruits in each round, handling them gently.",
+        "te": "ప్రతి రౌండ్‌లో పూర్తిగా పండిన కాయలను జాగ్రత్తగా చేతపట్టి కోయండి."
+      },
+      {
+        "en": "Sort and segregate damaged or rotted fruits separately.",
+        "te": "దెబ్బతిన్న లేదా కుళ్లిన కాయలను వేరుగా విభజించండి."
+      },
+      {
+        "en": "Check late-forming clusters for residual borer damage before final clearing.",
+        "te": "చివరిగా పొలం క్లియర్ చేయడానికి ముందు ఆలస్యంగా ఏర్పడిన గుత్తులలో మిగిలిన తొలుచు పురుగు నష్టాన్ని పరిశీలించండి."
+      },
+      {
+        "en": "Clear field residue promptly to reduce pest and disease carryover to the next season.",
+        "te": "వచ్చే సీజన్‌కు పురుగులు మరియు తెగుళ్ల వ్యాప్తిని తగ్గించేందుకు పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Germination",
+      "te": "మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 10,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Treat seed with Trichoderma or Carbendazim before sowing; sow at proper depth into adequate residual soil moisture and avoid waterlogged fields.",
+      "te": "విత్తే ముందు విత్తనాన్ని ట్రైకోడెర్మా లేదా కార్బెండజిమ్‌తో శుద్ధి చేయండి; సరైన లోతులో, తగినంత నేల తేమ ఉన్నప్పుడు విత్తండి, నీరు నిలిచే పొలాలను నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Low",
+      "te": "తక్కువ"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination.",
+      "te": "ఏకరీతి విత్తన మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify sowing depth is uniform across the field.",
+        "te": "పొలం అంతటా విత్తే లోతు ఏకరీతిగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain adequate soil moisture for seed germination.",
+        "te": "విత్తనం మొలకెత్తడానికి తగినంత నేల తేమను కాపాడండి."
+      },
+      {
+        "en": "Inspect field drainage to avoid water stagnation.",
+        "te": "నీరు నిలవకుండా ఉండేలా పొలం డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Seedling",
+      "te": "నారుమొక్క దశ"
+    },
+    "DASStart": 11,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Cutworm",
+      "te": "కత్తెర పురుగు (కట్‌వార్మ్)"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Collar Rot",
+      "te": "మెడకుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect stem bases at soil level for cut seedlings and white cottony fungal growth, and check young shoots for aphid colonies",
+      "te": "నేల మట్టం వద్ద కాండం అడుగుభాగంలో కత్తిరించిన నారుమొక్కలు మరియు తెల్లని దూది వంటి శిలీంధ్ర పెరుగుదల కోసం, లేత చిగుళ్లలో పేనుబంక గుంపుల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Maintain a loose, well-drained topsoil around seedling stems and avoid excess moisture that favours collar rot.",
+      "te": "నారుమొక్కల కాండం చుట్టూ వదులుగా, నీరు ఇంకే నేలను కాపాడండి; మెడకుళ్లు తెగులుకు దోహదపడే అధిక తేమను నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "todayPriority": {
+      "en": "Protect young seedlings and secure uniform crop establishment.",
+      "te": "లేత నారుమొక్కలను రక్షించి, ఏకరీతి పంట స్థాపనను నిర్ధారించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check stem bases at soil level for cut or wilted seedlings.",
+        "te": "నేల మట్టం వద్ద కాండం అడుగుభాగంలో కత్తిరించిన లేదా వాడిపోయిన నారుమొక్కల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Inspect for white cottony growth at the collar region indicating rot.",
+        "te": "మెడ ప్రాంతంలో కుళ్లు తెగులును సూచించే తెల్లని దూది వంటి పెరుగుదల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Monitor young shoots and leaves for aphid colonies.",
+        "te": "లేత చిగుళ్లు మరియు ఆకులలో పేనుబంక గుంపుల కోసం గమనించండి."
+      },
+      {
+        "en": "Thin out weak companion plants to maintain recommended stand counts.",
+        "te": "సిఫారసు చేసిన మొక్కల సంఖ్యను కాపాడేందుకు బలహీన పక్క మొక్కలను తొలగించండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Vegetative Growth",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 45,
+    "primaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "secondaryPest": {
+      "en": "Leafminer",
+      "te": "ఆకు తొలిచే పురుగు"
+    },
+    "majorDisease": {
+      "en": "Fusarium Wilt",
+      "te": "ఫ్యూసేరియం ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect scattered plants for sudden drooping and yellowing, and check the vascular tissue inside the stem for dark discoloration",
+      "te": "చెదురుమదురుగా వాడిపోయిన, పసుపు రంగు మారిన మొక్కల కోసం పరిశీలించండి; కాండం లోపలి నీటిరవాణా కణజాలంలో ముదురు రంగు మార్పు కోసం గమనించండి"
+    },
+    "precautions": {
+      "en": "Remove and destroy wilt-affected plants immediately to reduce soil-borne inoculum; control sucking pests only when economic threshold levels are reached.",
+      "te": "నేల ద్వారా వ్యాపించే తెగులు మూలాన్ని తగ్గించేందుకు ఎండు తెగులు సోకిన మొక్కలను వెంటనే తొలగించి నాశనం చేయండి; ఆర్థిక నష్ట స్థాయిని చేరుకున్నప్పుడు మాత్రమే రసం పీల్చే పురుగులను నియంత్రించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Guard against wilt spread and support healthy canopy growth.",
+      "te": "ఎండు తెగులు వ్యాప్తి నుండి కాపాడి, ఆరోగ్యకరమైన ఆకుపందిరి పెరుగుదలను ప్రోత్సహించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Walk the field to spot scattered plants showing sudden wilting or yellowing.",
+        "te": "అకస్మాత్తుగా వాడిపోవడం లేదా పసుపు రంగు మారడం కనిపించే మొక్కల కోసం పొలమంతా తిరిగి పరిశీలించండి."
+      },
+      {
+        "en": "Uproot a suspect plant and check the stem interior for dark streaks.",
+        "te": "అనుమానాస్పద మొక్కను పీకి కాండం లోపల ముదురు చారల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Monitor tender shoots and leaves for aphid and leafminer buildup.",
+        "te": "లేత చిగుళ్లు మరియు ఆకులలో పేనుబంక మరియు ఆకు తొలిచే పురుగు సంఖ్య పెరగడాన్ని గమనించండి."
+      },
+      {
+        "en": "Remove and destroy wilted plants along with surrounding soil.",
+        "te": "వాడిపోయిన మొక్కలను చుట్టుపక్కల నేలతో సహా తొలగించి నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Flowering",
+      "te": "పూత దశ"
+    },
+    "DASStart": 46,
+    "DASEnd": 65,
+    "primaryPest": {
+      "en": "Pod Borer (Helicoverpa)",
+      "te": "కాయతొలుచు పురుగు (హెలికోవెర్పా)"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Ascochyta Blight",
+      "te": "అస్కోకైటా ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect flower buds and terminal shoots for borer eggs and small caterpillars, and check leaves and stems for concentric-ringed brown lesions",
+      "te": "పూమొగ్గలు మరియు కొన చిగుళ్లలో తొలుచు పురుగు గుడ్లు మరియు చిన్న లార్వాల కోసం, ఆకులు మరియు కాండంలో కేంద్రీకృత వలయాలు గల గోధుమ రంగు మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Install pheromone traps and bird perches to aid early pod borer detection and natural predation; avoid overhead irrigation during humid, cloudy weather that favours blight.",
+      "te": "తొలిదశలో కాయతొలుచు పురుగును గుర్తించేందుకు మరియు సహజ శత్రు పక్షుల సహాయం కోసం ఫెరమోన్ ఎరలు మరియు పక్షి స్థావరాలను ఏర్పాటు చేయండి; ఎండు తెగులుకు అనుకూలమైన తేమ, మేఘావృత వాతావరణంలో పైనుండి నీటిపారుదలను నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Safeguard flowering and early pod set from pod borer damage.",
+      "te": "పూత దశ మరియు తొలిదశ కాయలను కాయతొలుచు పురుగు నష్టం నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect flower buds and terminal shoots for borer eggs and young larvae.",
+        "te": "పూమొగ్గలు మరియు కొన చిగుళ్లలో తొలుచు పురుగు గుడ్లు మరియు లేత లార్వాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Scout leaves and stems for concentric-ringed blight lesions.",
+        "te": "ఆకులు మరియు కాండంలో కేంద్రీకృత వలయాలు గల ఎండు తెగులు మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Install pheromone traps or bird perches to monitor and reduce borer activity.",
+        "te": "తొలుచు పురుగు కదలికను గమనించేందుకు మరియు తగ్గించేందుకు ఫెరమోన్ ఎరలు లేదా పక్షి స్థావరాలను ఏర్పాటు చేయండి."
+      },
+      {
+        "en": "Avoid indiscriminate insecticide use that harms pollinators during flowering.",
+        "te": "పూత దశలో పరాగసంపర్క కీటకాలకు హాని చేసే విచక్షణారహిత పురుగుమందుల వాడకాన్ని నివారించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Pod Development",
+      "te": "కాయ అభివృద్ధి దశ"
+    },
+    "DASStart": 66,
+    "DASEnd": 90,
+    "primaryPest": {
+      "en": "Pod Borer (Helicoverpa)",
+      "te": "కాయతొలుచు పురుగు (హెలికోవెర్పా)"
+    },
+    "secondaryPest": {
+      "en": "Pod Fly",
+      "te": "కాయ ఈగ"
+    },
+    "majorDisease": {
+      "en": "Botrytis Grey Mould",
+      "te": "బోట్రైటిస్ బూడిద బూజు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Cut open a sample of developing pods to check for internal borer feeding and grey fungal growth, especially in dense, humid canopy areas",
+      "te": "లోపలి తొలుచు పురుగు తినడాన్ని మరియు బూడిద రంగు శిలీంధ్ర పెరుగుదలను పరిశీలించేందుకు కొన్ని ఎదుగుతున్న కాయలను కోసి చూడండి, ముఖ్యంగా దట్టమైన, తేమతో కూడిన ఆకుపందిరి ప్రాంతాల్లో"
+    },
+    "precautions": {
+      "en": "Avoid excess plant density and ensure good air circulation to limit grey mould; hand-pick visible larvae in early stages of infestation.",
+      "te": "బూడిద బూజును తగ్గించేందుకు మొక్కల సాంద్రత మించకుండా, మంచి గాలి ప్రసరణను నిర్ధారించండి; తొలిదశలో కనిపించే లార్వాలను చేతితో ఏరి తీయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect developing pods from borer damage and control grey mould spread.",
+      "te": "ఎదుగుతున్న కాయలను తొలుచు పురుగు నష్టం నుండి రక్షించి, బూడిద బూజు వ్యాప్తిని నియంత్రించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Cut open a sample of pods to check for internal borer larvae.",
+        "te": "లోపలి తొలుచు పురుగు లార్వాల కోసం కొన్ని కాయలను కోసి చూడండి."
+      },
+      {
+        "en": "Inspect dense canopy areas for grey woolly fungal growth on pods and stems.",
+        "te": "దట్టమైన ఆకుపందిరి ప్రాంతాల్లో కాయలు మరియు కాండంపై బూడిద రంగు నూలు వంటి శిలీంధ్ర పెరుగుదల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Check pods near the base of the plant for pod fly entry marks.",
+        "te": "మొక్క అడుగుభాగానికి దగ్గరగా ఉన్న కాయలలో కాయ ఈగ చొచ్చుకుపోయిన గుర్తుల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Improve field aeration by managing weeds and avoiding overcrowded rows.",
+        "te": "కలుపును నియంత్రించి, గుమిగూడిన వరుసలను నివారించడం ద్వారా పొలం గాలి ప్రసరణను మెరుగుపరచండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Pod Maturity",
+      "te": "కాయ పక్వ దశ"
+    },
+    "DASStart": 91,
+    "DASEnd": 105,
+    "primaryPest": {
+      "en": "Pod Borer (Helicoverpa)",
+      "te": "కాయతొలుచు పురుగు (హెలికోవెర్పా)"
+    },
+    "secondaryPest": {
+      "en": "Pod Fly",
+      "te": "కాయ ఈగ"
+    },
+    "majorDisease": {
+      "en": "Dry Root Rot",
+      "te": "పొడి వేరుకుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect maturing pods for boreholes and shrivelling, and check plants under moisture stress for straw-coloured drying and brittle roots",
+      "te": "పక్వానికి వస్తున్న కాయలలో రంధ్రాలు మరియు ముడతలు కోసం, తేమ లోపంతో ఉన్న మొక్కలలో గడ్డి రంగు ఎండిపోవడం మరియు పెళుసైన వేర్ల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid moisture stress in the final filling period, since stressed plants are more prone to dry root rot; time harvest to avoid pod shattering.",
+      "te": "ఈ చివరిదశలో తేమ లోపం లేకుండా చూసుకోండి, ఎందుకంటే ఒత్తిడికి గురైన మొక్కలు పొడి వేరుకుళ్లు తెగులుకు ఎక్కువగా గురవుతాయి; కాయలు రాలిపోకుండా సకాలంలో కోత సమయాన్ని నిర్ణయించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect maturing pods and monitor plant health ahead of harvest.",
+      "te": "పక్వానికి వస్తున్న కాయలను రక్షించి, కోతకు ముందు మొక్క ఆరోగ్యాన్ని పరిశీలించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check maturing pods for boreholes, shrivelling, or premature drying.",
+        "te": "పక్వానికి వస్తున్న కాయలలో రంధ్రాలు, ముడతలు లేదా ముందస్తు ఎండిపోవడం కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Look for straw-coloured, drooping plants that pull out easily with brittle roots.",
+        "te": "గడ్డి రంగులో వాడిపోయి, తేలికగా పీకుకుపోయే పెళుసైన వేర్లు గల మొక్కల కోసం గమనించండి."
+      },
+      {
+        "en": "Avoid moisture stress by ensuring timely light irrigation if the topsoil dries out.",
+        "te": "నేల పైపొర ఎండిపోతే సకాలంలో తేలికపాటి నీటిపారుదల చేసి తేమ లోపం లేకుండా చూసుకోండి."
+      },
+      {
+        "en": "Plan harvest timing to avoid pod shattering and grain loss.",
+        "te": "కాయలు రాలిపోవడం మరియు గింజ నష్టం జరగకుండా కోత సమయాన్ని ప్రణాళిక చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Bengal Gram",
+    "stage": {
+      "en": "Harvest",
+      "te": "కోత దశ"
+    },
+    "DASStart": 106,
+    "DASEnd": 120,
+    "primaryPest": {
+      "en": "Pod Borer (Helicoverpa)",
+      "te": "కాయతొలుచు పురుగు (హెలికోవెర్పా)"
+    },
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": {
+      "en": "Check plant stands for uniform drying and remaining pods for residual borer damage before cutting",
+      "te": "కోసేముందు మొక్కలు ఏకరీతిగా ఎండటాన్ని, మిగిలిన కాయలలో మిగిలిన తొలుచు పురుగు నష్టాన్ని పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Harvest when plants have dried to a straw colour and pods rattle; thresh and dry grain thoroughly before storage to prevent bruchid beetle infestation.",
+      "te": "మొక్కలు గడ్డి రంగుకు ఎండి, కాయలు కదిలిస్తే శబ్దం వచ్చే దశలో కోత కోయండి; బద్దపురుగు సోకకుండా నిల్వకు ముందు గింజలను కల్లి బాగా ఆరబెట్టండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete timely harvest and preserve grain quality during storage.",
+      "te": "సకాలంలో కోత పూర్తి చేసి, నిల్వ సమయంలో గింజ నాణ్యతను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Harvest plants once they have dried uniformly to a straw colour.",
+        "te": "మొక్కలు ఏకరీతిగా గడ్డి రంగుకు ఎండిన తర్వాత కోత కోయండి."
+      },
+      {
+        "en": "Thresh and sun-dry the harvested produce thoroughly before storage.",
+        "te": "నిల్వకు ముందు కోసిన దిగుబడిని కల్లి ఎండలో బాగా ఆరబెట్టండి."
+      },
+      {
+        "en": "Check dried grain for bruchid beetle holes before bagging.",
+        "te": "సంచుల్లో నింపే ముందు ఎండిన గింజలలో బద్దపురుగు రంధ్రాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Clear field residue promptly to reduce pest carryover to the next season.",
+        "te": "వచ్చే సీజన్‌కు పురుగుల వ్యాప్తిని తగ్గించేందుకు పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+   {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Nursery / Germination",
+      "te": "నారుమడి / మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 10,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Use pre-germinated, treated seed on a well-levelled, well-drained nursery bed; maintain thin water film and avoid deep standing water that suffocates sprouts.",
+      "te": "బాగా చదునైన, నీరు ఇంకే నారుమడిలో ముందుగా మొలకెత్తిన, శుద్ధి చేసిన విత్తనాన్ని వాడండి; సన్నని నీటి పొరను కాపాడి, మొలకలను ఉక్కిరిబిక్కిరి చేసే లోతైన నిలిచిన నీటిని నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Establish uniform seed germination in the nursery bed.",
+      "te": "నారుమడిలో ఏకరీతి విత్తన మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Verify the nursery bed is level to avoid pooling in low spots.",
+        "te": "లోతట్టు ప్రాంతాల్లో నీరు నిలవకుండా నారుమడి చదునుగా ఉందో లేదో సరిచూసుకోండి."
+      },
+      {
+        "en": "Maintain a thin, uniform water film for even germination.",
+        "te": "ఏకరీతి మొలకెత్తడానికి సన్నని, ఏకరీతి నీటి పొరను కాపాడండి."
+      },
+      {
+        "en": "Inspect bed drainage to avoid prolonged waterlogging.",
+        "te": "ఎక్కువసేపు నీరు నిలవకుండా నారుమడి డ్రైనేజీని పరిశీలించండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Seedling",
+      "te": "నారుమొక్క దశ"
+    },
+    "DASStart": 11,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Stem Borer (Early Shoot Borer)",
+      "te": "కాండం తొలుచు పురుగు (తొలిదశ చిగురు తొలుచు పురుగు)"
+    },
+    "secondaryPest": {
+      "en": "Whorl Maggot",
+      "te": "సుడి ఈగ పురుగు"
+    },
+    "majorDisease": {
+      "en": "Seedling Blast",
+      "te": "నారు మెడవిరుపు తెగులు (బ్లాస్ట్)"
+    },
+    "scoutingFocus": {
+      "en": "Inspect central shoots for dead-heart symptoms and leaf blades for small spindle-shaped grey-centred blast lesions",
+      "te": "మధ్య చిగుళ్లలో డెడ్‌హార్ట్ లక్షణాల కోసం, ఆకు రెక్కలలో బూడిద రంగు మధ్యభాగం గల చిన్న కదురు ఆకారపు బ్లాస్ట్ మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Transplant seedlings at the recommended age (20-25 days) to reduce early stem borer damage; avoid excess nitrogen which favours blast development.",
+      "te": "తొలిదశ కాండం తొలుచు పురుగు నష్టాన్ని తగ్గించేందుకు సిఫారసు చేసిన వయస్సులో (20-25 రోజులు) నారుమొక్కలను నాటండి; బ్లాస్ట్ తెగులు అభివృద్ధికి దోహదపడే అధిక నత్రజనిని నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "todayPriority": {
+      "en": "Protect young seedlings and support successful transplanting establishment.",
+      "te": "లేత నారుమొక్కలను రక్షించి, నాటిన తర్వాత విజయవంతమైన స్థాపనను ప్రోత్సహించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check central shoots for dead-heart symptoms indicating stem borer entry.",
+        "te": "కాండం తొలుచు పురుగు చొచ్చుకుపోవడాన్ని సూచించే డెడ్‌హార్ట్ లక్షణాల కోసం మధ్య చిగుళ్లను పరిశీలించండి."
+      },
+      {
+        "en": "Inspect leaf blades for small spindle-shaped grey-centred blast lesions.",
+        "te": "ఆకు రెక్కలలో బూడిద రంగు మధ్యభాగం గల చిన్న కదురు ఆకారపు బ్లాస్ట్ మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Look for silvery, damaged whorl tips indicating whorl maggot activity.",
+        "te": "సుడి ఈగ పురుగు కదలికను సూచించే వెండి రంగు, దెబ్బతిన్న సుడి కొనల కోసం గమనించండి."
+      },
+      {
+        "en": "Maintain shallow standing water to support recovery after transplanting.",
+        "te": "నాటిన తర్వాత కోలుకోవడానికి తోడ్పడేలా నిస్సారంగా నిలిచిన నీటిని కాపాడండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Tillering",
+      "te": "పిలకలు వేసే దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 45,
+    "primaryPest": {
+      "en": "Leaf Folder",
+      "te": "ఆకు చుట్టు పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Brown Planthopper",
+      "te": "గోధుమ రంగు దోమ (బ్రౌన్ ప్లాంట్‌హాపర్)"
+    },
+    "majorDisease": {
+      "en": "Leaf Blast",
+      "te": "ఆకు మెడవిరుపు తెగులు (బ్లాస్ట్)"
+    },
+    "scoutingFocus": {
+      "en": "Inspect leaves for longitudinally folded, whitish streaked blades and check the base of plants for planthopper colonies and blast lesions",
+      "te": "పొడవుగా చుట్టుకుపోయిన, తెల్లని చారలు గల ఆకుల కోసం, మొక్కల అడుగుభాగంలో దోమ గుంపులు మరియు బ్లాస్ట్ మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid excess nitrogen and maintain optimum plant spacing to reduce leaf folder and planthopper buildup; drain the field periodically to disrupt planthopper breeding.",
+      "te": "ఆకు చుట్టు పురుగు మరియు దోమ సంఖ్య పెరగకుండా అధిక నత్రజనిని నివారించి, సరైన మొక్కల దూరాన్ని కాపాడండి; దోమల సంతానోత్పత్తికి అంతరాయం కలిగించేందుకు క్రమానుగతంగా పొలంలో నీటిని తీసివేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Promote vigorous tillering while protecting the canopy from folder and blast damage.",
+      "te": "ఆకు చుట్టు పురుగు మరియు బ్లాస్ట్ నష్టం నుండి ఆకుపందిరిని రక్షిస్తూ, ధృడమైన పిలకల పెరుగుదలను ప్రోత్సహించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect leaves for longitudinally folded, whitish streaked blades.",
+        "te": "పొడవుగా చుట్టుకుపోయిన, తెల్లని చారలు గల ఆకు రెక్కల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Check the base of tillers for brown planthopper colonies.",
+        "te": "పిలకల అడుగుభాగంలో గోధుమ రంగు దోమ గుంపుల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Scout upper leaves for spindle-shaped blast lesions with grey centres.",
+        "te": "బూడిద రంగు మధ్యభాగం గల కదురు ఆకారపు బ్లాస్ట్ మచ్చల కోసం పై ఆకులను పరిశీలించండి."
+      },
+      {
+        "en": "Drain and dry the field periodically to discourage planthopper buildup.",
+        "te": "దోమ సంఖ్య పెరగకుండా క్రమానుగతంగా పొలంలో నీటిని తీసివేసి ఆరబెట్టండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Panicle Initiation and Booting",
+      "te": "కంకి ప్రారంభం మరియు కంకి దశ"
+    },
+    "DASStart": 46,
+    "DASEnd": 65,
+    "primaryPest": {
+      "en": "Gall Midge",
+      "te": "కంకి పురుగు (గాల్ మిడ్జ్)"
+    },
+    "secondaryPest": {
+      "en": "Stem Borer (Whitehead)",
+      "te": "కాండం తొలుచు పురుగు (వైట్‌హెడ్)"
+    },
+    "majorDisease": {
+      "en": "Sheath Blight",
+      "te": "ఆకుతొడుగు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect central shoots for onion leaf (silver shoot) symptoms and check lower leaf sheaths for irregular greenish-grey water-soaked lesions",
+      "te": "మధ్య చిగుళ్లలో ఉల్లిపాయ ఆకు (సిల్వర్ షూట్) లక్షణాల కోసం, కింది ఆకు తొడుగులలో క్రమరహిత ఆకుపచ్చ-బూడిద రంగు నీటిమయమైన మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "This is a critical stage during monsoon humidity spells; avoid excess nitrogen and dense planting that favour sheath blight spread.",
+      "te": "వర్షాకాలపు తేమ సమయంలో ఇది కీలక దశ; ఆకుతొడుగు ఎండు తెగులు వ్యాప్తికి దోహదపడే అధిక నత్రజని మరియు దట్టమైన నాటుదలను నివారించండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect the developing panicle inside the boot leaf from gall midge and sheath blight.",
+      "te": "కంకి తొడుగు ఆకు లోపల ఎదుగుతున్న కంకిని గాల్ మిడ్జ్ మరియు ఆకుతొడుగు ఎండు తెగులు నుండి రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check central shoots for tubular, onion leaf (silver shoot) symptoms.",
+        "te": "గొట్టం ఆకారపు, ఉల్లిపాయ ఆకు (సిల్వర్ షూట్) లక్షణాల కోసం మధ్య చిగుళ్లను పరిశీలించండి."
+      },
+      {
+        "en": "Inspect lower leaf sheaths for irregular greenish-grey water-soaked patches.",
+        "te": "కింది ఆకు తొడుగులలో క్రమరహిత ఆకుపచ్చ-బూడిద రంగు నీటిమయమైన మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Look for whitehead panicles indicating stem borer damage at booting.",
+        "te": "కంకి దశలో కాండం తొలుచు పురుగు నష్టాన్ని సూచించే తెల్లని కంకుల కోసం గమనించండి."
+      },
+      {
+        "en": "Ensure proper field drainage to reduce humidity within the dense canopy.",
+        "te": "దట్టమైన ఆకుపందిరి లోపల తేమను తగ్గించేందుకు సరైన పొలం డ్రైనేజీని నిర్ధారించండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Flowering / Heading",
+      "te": "పూత / కంకి బయటకు వచ్చే దశ"
+    },
+    "DASStart": 66,
+    "DASEnd": 85,
+    "primaryPest": {
+      "en": "Brown Planthopper",
+      "te": "గోధుమ రంగు దోమ (బ్రౌన్ ప్లాంట్‌హాపర్)"
+    },
+    "secondaryPest": {
+      "en": "Rice Bug",
+      "te": "వరి నల్లి పురుగు"
+    },
+    "majorDisease": {
+      "en": "Neck Blast",
+      "te": "మెడవిరుపు తెగులు (నెక్ బ్లాస్ట్)"
+    },
+    "scoutingFocus": {
+      "en": "Inspect panicle necks for blackish-brown constriction and lodging plants for hopperburn at the base of the canopy",
+      "te": "కంకి మెడల్లో నల్లని-గోధుమ రంగు కుంచించుకుపోవడం కోసం, ఆకుపందిరి అడుగుభాగంలో వాలిపోతున్న మొక్కల్లో హాపర్‌బర్న్ కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid indiscriminate insecticide spraying that kills natural predators of planthoppers; time any fungicide spray to just before or at heading to protect against neck blast.",
+      "te": "దోమల సహజ శత్రువులను చంపే విచక్షణారహిత పురుగుమందుల పిచికారీని నివారించండి; మెడవిరుపు తెగులు నుండి రక్షణ కోసం శిలీంధ్రనాశిని పిచికారీని కంకి బయటకు వచ్చే ముందు లేదా అదే సమయంలో చేయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect the exposed panicle neck from blast infection during flowering.",
+      "te": "పూత దశలో బయటకు వచ్చిన కంకి మెడను మెడవిరుపు తెగులు సోకకుండా రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Examine panicle necks for blackish-brown constriction just below the grains.",
+        "te": "గింజలకు కొద్దిగా కింద కంకి మెడల్లో నల్లని-గోధుమ రంగు కుంచించుకుపోవడం కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Part the canopy at the base to check for planthopper colonies and hopperburn patches.",
+        "te": "దోమ గుంపులు మరియు హాపర్‌బర్న్ మచ్చల కోసం ఆకుపందిరి అడుగుభాగాన్ని విడదీసి పరిశీలించండి."
+      },
+      {
+        "en": "Scout panicles for rice bug adults sucking on developing grains.",
+        "te": "ఎదుగుతున్న గింజలను పీలుస్తున్న వరి నల్లి పెద్ద పురుగుల కోసం కంకులను పరిశీలించండి."
+      },
+      {
+        "en": "Avoid disturbing the field unnecessarily during peak flowering hours.",
+        "te": "గరిష్ట పూత గంటల్లో పొలాన్ని అనవసరంగా కదిలించకుండా చూసుకోండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Grain Filling (Milk to Dough)",
+      "te": "గింజ నిండే దశ (పాలు నుండి పిండి దశ)"
+    },
+    "DASStart": 86,
+    "DASEnd": 105,
+    "primaryPest": {
+      "en": "Rice Bug",
+      "te": "వరి నల్లి పురుగు"
+    },
+    "secondaryPest": {
+      "en": "Brown Planthopper",
+      "te": "గోధుమ రంగు దోమ (బ్రౌన్ ప్లాంట్‌హాపర్)"
+    },
+    "majorDisease": {
+      "en": "Bacterial Leaf Blight",
+      "te": "బాక్టీరియా ఆకు ఎండు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect grains for chaffy, discoloured spots from bug feeding and check leaf tips for yellowing, wavy-margined lesions that spread downward",
+      "te": "నల్లి పురుగు తినడం వల్ల ఏర్పడిన పొట్టు, రంగు మారిన మచ్చల కోసం గింజలను, కిందికి వ్యాపిస్తున్న పసుపు రంగు, అలల అంచు మచ్చల కోసం ఆకు కొనలను పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid excess nitrogen top dressing at this stage, which favours bacterial blight; maintain field sanitation to reduce rice bug carryover from bunds.",
+      "te": "బాక్టీరియా ఎండు తెగులుకు దోహదపడే అధిక నత్రజని పైపాటును ఈ దశలో నివారించండి; గట్ల నుండి వరి నల్లి పురుగు వ్యాప్తిని తగ్గించేందుకు పొలం పరిశుభ్రతను కాపాడండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Protect filling grains from bug damage and control bacterial blight spread.",
+      "te": "నిండుతున్న గింజలను నల్లి పురుగు నష్టం నుండి రక్షించి, బాక్టీరియా ఎండు తెగులు వ్యాప్తిని నియంత్రించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect developing grains for chaffy, discoloured feeding spots.",
+        "te": "నిండుతున్న గింజలలో పొట్టు, రంగు మారిన తినడం మచ్చల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Check leaf tips for yellowing, wavy-margined lesions spreading downward.",
+        "te": "కిందికి వ్యాపిస్తున్న పసుపు రంగు, అలల అంచు మచ్చల కోసం ఆకు కొనలను పరిశీలించండి."
+      },
+      {
+        "en": "Keep field bunds clean and trimmed to reduce rice bug shelter.",
+        "te": "వరి నల్లి పురుగు ఆశ్రయాన్ని తగ్గించేందుకు పొలం గట్లను శుభ్రంగా, కత్తిరించి ఉంచండి."
+      },
+      {
+        "en": "Maintain field drainage to reduce continued planthopper buildup.",
+        "te": "దోమ సంఖ్య పెరగకుండా పొలం డ్రైనేజీని కాపాడండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Paddy",
+    "stage": {
+      "en": "Maturity and Harvest",
+      "te": "పక్వం మరియు కోత దశ"
+    },
+    "DASStart": 106,
+    "DASEnd": 135,
+    "primaryPest": {
+      "en": "Rice Bug",
+      "te": "వరి నల్లి పురుగు"
+    },
+    "secondaryPest": null,
+    "majorDisease": {
+      "en": "Grain Discoloration",
+      "te": "గింజ రంగు మారడం (తెగులు)"
+    },
+    "scoutingFocus": {
+      "en": "Check panicles for uniform golden-yellow ripening and grains for dark blotches or fungal discoloration before cutting",
+      "te": "కోసేముందు కంకులు ఏకరీతిగా బంగారు-పసుపు రంగుకు మారడాన్ని, గింజలలో ముదురు మచ్చలు లేదా శిలీంధ్ర రంగు మార్పు కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Drain the field about 7-10 days before harvest for easier cutting and better grain quality; harvest promptly at maturity to avoid shattering and bird or rice bug damage.",
+      "te": "సులభంగా కోయడానికి మరియు మెరుగైన గింజ నాణ్యత కోసం కోతకు 7-10 రోజుల ముందు పొలంలో నీటిని తీసివేయండి; గింజలు రాలిపోవడం మరియు పక్షులు లేదా వరి నల్లి పురుగు నష్టం జరగకుండా పక్వానికి రాగానే వెంటనే కోత కోయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Complete timely harvest to preserve grain yield and quality.",
+      "te": "గింజ దిగుబడి మరియు నాణ్యతను కాపాడేందుకు సకాలంలో కోత పూర్తి చేయండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Harvest when 80-85% of grains in the panicle have turned golden-yellow.",
+        "te": "కంకిలో 80-85% గింజలు బంగారు-పసుపు రంగుకు మారినప్పుడు కోత కోయండి."
+      },
+      {
+        "en": "Drain standing water from the field ahead of the planned harvest date.",
+        "te": "ప్రణాళిక చేసిన కోత తేదీకి ముందు పొలంలో నిలిచిన నీటిని తీసివేయండి."
+      },
+      {
+        "en": "Check grains for dark blotches or discoloration before threshing.",
+        "te": "నూర్చే ముందు గింజలలో ముదురు మచ్చలు లేదా రంగు మార్పు కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Dry and store grain properly, and clear field residue promptly after harvest.",
+        "te": "గింజలను సరిగ్గా ఆరబెట్టి నిల్వ చేయండి; కోత తర్వాత పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  }
+
+]
