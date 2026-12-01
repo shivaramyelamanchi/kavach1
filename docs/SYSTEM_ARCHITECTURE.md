@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-Vajrakavach is a crop-advisory application. It stores farmer and field details, uses the farmer's crop and sowing date to determine crop stage, obtains current weather, and produces a stage-based advisory report with risk, monitoring, scouting, and recommended-action data.
+Vajrakavach is a crop-advisory application. It stores farmer and field details, uses the farmer's crop and showing date to determine crop stage, obtains current weather and produces a stage-based advisory report with risk, monitoring, scouting and recommended-action data.
 
 The current objective is to support farmer registration, manual report generation, report history, and report viewing through a React portal. A standalone script also generates reports for farmers whose latest report is older than one day.
 

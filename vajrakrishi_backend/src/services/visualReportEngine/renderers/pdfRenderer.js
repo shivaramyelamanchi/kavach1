@@ -8,7 +8,7 @@ async function generatePdf(html) {
   let browser;
 
   try {
-    browser = await puppeteer.launch({ headless: true });
+    browser = await puppeteer.launch({ headless: "shell" });
     const page = await browser.newPage();
 
     await page.setContent(html, { waitUntil: "load" });

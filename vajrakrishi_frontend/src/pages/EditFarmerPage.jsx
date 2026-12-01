@@ -14,8 +14,15 @@ export default function EditFarmerPage() {
     crop: "",
     variety: "",
     sowingDate: "",
+    reportIntervalDays: 3,
     latitude: "",
     longitude: "",
+    fieldVertices: [
+      { latitude: "", longitude: "" },
+      { latitude: "", longitude: "" },
+      { latitude: "", longitude: "" },
+      { latitude: "", longitude: "" },
+    ],
   });
 
   const [loading, setLoading] = useState(true);
@@ -29,7 +36,7 @@ export default function EditFarmerPage() {
         setLoading(true);
         setError(null);
         const result = await getFarmerById(id);
-        
+
         const farmer = result?.data ? result.data : result;
 
         if (farmer) {
@@ -41,6 +48,33 @@ export default function EditFarmerPage() {
             }
           }
 
+          let loadedVertices = [
+            { latitude: "", longitude: "" },
+            { latitude: "", longitude: "" },
+            { latitude: "", longitude: "" },
+            { latitude: "", longitude: "" },
+          ];
+
+          if (
+            Array.isArray(farmer.fieldCoordinates) &&
+            farmer.fieldCoordinates.length > 0
+          ) {
+            loadedVertices = farmer.fieldCoordinates.map((coord) => ({
+              latitude:
+                Array.isArray(coord) && coord[0] != null
+                  ? String(coord[0])
+                  : "",
+              longitude:
+                Array.isArray(coord) && coord[1] != null
+                  ? String(coord[1])
+                  : "",
+            }));
+
+            while (loadedVertices.length < 3) {
+              loadedVertices.push({ latitude: "", longitude: "" });
+            }
+          }
+
           setFormData({
             name: farmer.name || "",
             mobile: farmer.mobile || "",
@@ -48,15 +82,19 @@ export default function EditFarmerPage() {
             crop: farmer.crop || "",
             variety: farmer.variety || "",
             sowingDate: parsedDateString,
+            reportIntervalDays: farmer.reportIntervalDays || 3,
             latitude: farmer.latitude || "",
             longitude: farmer.longitude || "",
+            fieldVertices: loadedVertices,
           });
         } else {
           setError("No farmer profile matched this record identifier.");
         }
       } catch (err) {
         console.error("🔴 Vajrakavach Fetch Pipeline Exception:", err);
-        setError("Failed to synchronize with node repository. Verify connectivity.");
+        setError(
+          "Failed to synchronize with node repository. Verify connectivity.",
+        );
       } finally {
         setLoading(false);
       }
@@ -75,11 +113,103 @@ export default function EditFarmerPage() {
     }));
   };
 
+  const handleVertexChange = (index, field, value) => {
+    setFormData((current) => ({
+      ...current,
+      fieldVertices: current.fieldVertices.map((vertex, vertexIndex) =>
+        vertexIndex === index ? { ...vertex, [field]: value } : vertex,
+      ),
+    }));
+  };
+
+  const addVertex = () => {
+    setFormData((current) => ({
+      ...current,
+      fieldVertices: [
+        ...current.fieldVertices,
+        { latitude: "", longitude: "" },
+      ],
+    }));
+  };
+
+  const removeVertex = (index) => {
+    setFormData((current) => {
+      if (current.fieldVertices.length <= 3) {
+        return current;
+      }
+
+      return {
+        ...current,
+        fieldVertices: current.fieldVertices.filter(
+          (_, vertexIndex) => vertexIndex !== index,
+        ),
+      };
+    });
+  };
+
+  const validateFieldVertices = (vertices) => {
+    if (!Array.isArray(vertices) || vertices.length < 3) {
+      return { error: "Enter at least three field vertices." };
+    }
+
+    const fieldCoordinates = [];
+
+    for (let index = 0; index < vertices.length; index += 1) {
+      const { latitude, longitude } = vertices[index];
+
+      if (
+        (typeof latitude === "string" && latitude.trim() === "") ||
+        (typeof longitude === "string" && longitude.trim() === "") ||
+        latitude == null ||
+        longitude == null
+      ) {
+        return {
+          error: `Vertex ${index + 1} needs both latitude and longitude.`,
+        };
+      }
+
+      const numericLatitude = Number(latitude);
+      const numericLongitude = Number(longitude);
+
+      if (
+        !Number.isFinite(numericLatitude) ||
+        !Number.isFinite(numericLongitude) ||
+        numericLatitude < -90 ||
+        numericLatitude > 90 ||
+        numericLongitude < -180 ||
+        numericLongitude > 180
+      ) {
+        return {
+          error: `Vertex ${index + 1} has an invalid latitude or longitude.`,
+        };
+      }
+
+      fieldCoordinates.push([numericLatitude, numericLongitude]);
+    }
+
+    return { fieldCoordinates };
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
+
+    const coordinateValidation = validateFieldVertices(formData.fieldVertices);
+
+    if (coordinateValidation.error) {
+      alert(coordinateValidation.error);
+      return;
+    }
+
     try {
       setUpdating(true);
-      await updateFarmer(id, formData);
+      const farmerDetails = { ...formData };
+      delete farmerDetails.fieldVertices;
+      const farmerData = {
+        ...farmerDetails,
+        fieldCoordinates: coordinateValidation.fieldCoordinates,
+      };
+
+      await updateFarmer(id, farmerData);
       alert("Farmer profile data synchronized successfully!");
       navigate("/farmers");
     } catch (err) {
@@ -91,8 +221,10 @@ export default function EditFarmerPage() {
   };
 
   // Tailwind uniform styling tokens
-  const inputClasses = "w-full text-xs px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#0a361b] focus:bg-white transition-all font-medium text-gray-800 placeholder-gray-400";
-  const labelClasses = "block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1.5";
+  const inputClasses =
+    "w-full text-xs px-4 py-3 bg-gray-50/50 border border-gray-200 rounded-xl focus:outline-none focus:border-[#0a361b] focus:bg-white transition-all font-medium text-gray-800 placeholder-gray-400";
+  const labelClasses =
+    "block text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-1.5";
 
   // Loading UI View State
   if (loading) {
@@ -126,7 +258,6 @@ export default function EditFarmerPage() {
   return (
     <MainLayout>
       <div className="max-w-4xl mx-auto space-y-8 py-4 font-sans">
-        
         {/* HEADER CONTROLS ACTIONS PANEL */}
         <div className="border-b border-gray-100 pb-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
@@ -134,43 +265,42 @@ export default function EditFarmerPage() {
               Modify Field Directory Row
             </h1>
             <p className="text-xs text-gray-400 font-medium mt-0.5">
-              Editing Database Reference System UID: <span className="font-mono text-amber-600 font-bold">{id}</span>
+              Editing Database Reference System UID:{" "}
+              <span className="font-mono text-amber-600 font-bold">{id}</span>
             </p>
           </div>
           <button
-            type="button"
             onClick={() => navigate("/farmers")}
-            className="w-fit text-xs font-bold text-gray-500 hover:text-gray-700 bg-white border border-gray-200 px-4 py-2 rounded-xl transition-all cursor-pointer"
+            className="self-start sm:self-auto text-xs font-bold text-gray-500 hover:text-gray-800 bg-gray-50 hover:bg-gray-100 px-4 py-2.5 rounded-xl transition-all"
           >
-            ← Cancel and Back
+            ← Return to Directory
           </button>
         </div>
 
         {/* CORE GRID FORM COMPONENT CONTAINER */}
         <form onSubmit={handleSubmit} className="space-y-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            
             {/* COLUMN CARD 1: IDENTITY DETAILS */}
             <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-xs space-y-4">
               <h3 className="text-xs font-bold text-[#0a361b] uppercase tracking-wider border-b border-gray-50 pb-2 flex items-center gap-2">
-                <span>👤</span> Core Personal Identity Identifiers
+                <span>👤</span> Agricultural Identity
               </h3>
 
               <div>
-                <label className={labelClasses}>Farmer Name</label>
+                <label className={labelClasses}>Primary Farmer Name</label>
                 <input
                   type="text"
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
-                  placeholder="Enter full name"
+                  placeholder="Enter registered legal name"
                   className={inputClasses}
                   required
                 />
               </div>
 
               <div>
-                <label className={labelClasses}>Mobile Contact String</label>
+                <label className={labelClasses}>Cellular Contact String</label>
                 <input
                   type="text"
                   name="mobile"
@@ -237,6 +367,23 @@ export default function EditFarmerPage() {
                 />
               </div>
 
+              <div>
+                <label className={labelClasses}>Report Interval (Days)</label>
+                <input
+                  type="number"
+                  name="reportIntervalDays"
+                  min="1"
+                  step="1"
+                  placeholder="e.g. 3"
+                  value={formData.reportIntervalDays}
+                  onChange={handleChange}
+                  className={inputClasses}
+                />
+                <p className="text-[10px] text-gray-400 mt-1">
+                  Generate a new report after this many days.
+                </p>
+              </div>
+
               <div className="grid grid-cols-2 gap-4 pt-1">
                 <div>
                   <label className={labelClasses}>Center Latitude</label>
@@ -264,7 +411,73 @@ export default function EditFarmerPage() {
                 </div>
               </div>
             </div>
+          </div>
 
+          {/* CARD 3: FIELD BOUNDARY POLYGON COORDINATES */}
+          <div className="bg-white border border-gray-100 rounded-2xl p-6 shadow-xs space-y-4">
+            <h3 className="text-xs font-bold text-[#0a361b] uppercase tracking-wider border-b border-gray-50 pb-2 flex items-center gap-2">
+              <span>🗺️</span> Field Boundary Polygon Coordinates
+            </h3>
+            <p className="text-[11px] text-gray-400 font-medium">
+              Enter boundary vertices in walking order. Add vertices for irregular fields; at least three are required.
+            </p>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {formData.fieldVertices.map((vertex, index) => (
+                <div
+                  key={`vertex-${index}`}
+                  className="p-4 bg-gray-50/50 border border-gray-100 rounded-xl space-y-2"
+                >
+                  <div className="flex justify-between items-center">
+                    <span className="text-[10px] font-bold text-amber-600 uppercase tracking-widest">
+                      Vertex {index + 1}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => removeVertex(index)}
+                      disabled={formData.fieldVertices.length <= 3}
+                      className={`text-[11px] font-bold border-none bg-transparent ${
+                        formData.fieldVertices.length <= 3
+                          ? "text-gray-300 cursor-not-allowed"
+                          : "text-red-600 hover:text-red-800 cursor-pointer"
+                      }`}
+                    >
+                      Remove
+                    </button>
+                  </div>
+                  <div className="flex gap-2">
+                    <input
+                      type="number"
+                      step="any"
+                      placeholder="Latitude (-90 to 90)"
+                      value={vertex.latitude}
+                      onChange={(event) =>
+                        handleVertexChange(index, "latitude", event.target.value)
+                      }
+                      className={`${inputClasses} font-mono bg-white`}
+                    />
+                    <input
+                      type="number"
+                      step="any"
+                      placeholder="Longitude (-180 to 180)"
+                      value={vertex.longitude}
+                      onChange={(event) =>
+                        handleVertexChange(index, "longitude", event.target.value)
+                      }
+                      className={`${inputClasses} font-mono bg-white`}
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={addVertex}
+              className="inline-flex items-center text-xs font-bold text-[#0a361b] hover:text-[#062311] border border-[#0a361b] hover:bg-emerald-50 bg-white px-4 py-2.5 rounded-xl cursor-pointer transition-all"
+            >
+              + Add vertex
+            </button>
           </div>
 
           {/* MASTER ACTIONS DISPATCH CONTROLLER TRIGGER */}
@@ -276,11 +489,12 @@ export default function EditFarmerPage() {
                 updating ? "opacity-50 cursor-not-allowed animate-pulse" : ""
               }`}
             >
-              {updating ? "Syncing Database Row..." : "💾 Save Operational Changes"}
+              {updating
+                ? "Syncing Database Row..."
+                : "💾 Save Operational Changes"}
             </button>
           </div>
         </form>
-
       </div>
     </MainLayout>
   );

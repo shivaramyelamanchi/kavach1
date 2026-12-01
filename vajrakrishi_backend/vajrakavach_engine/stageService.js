@@ -1,11 +1,17 @@
 const cropKnowledge = require("./knowledge/cropKnowledge.json");
+const { getCanonicalCrop } = require("./cropIdentity");
 
 function getStage(crop, das) {
+    const canonicalCrop = getCanonicalCrop(crop);
+
+    if (!canonicalCrop) {
+        return "Unknown Stage";
+    }
 
     const record = cropKnowledge.find(
 
         item =>
-            item.crop.toLowerCase() === crop.toLowerCase() &&
+            item.crop === canonicalCrop &&
             das >= item.DASStart &&
             das <= item.DASEnd
 

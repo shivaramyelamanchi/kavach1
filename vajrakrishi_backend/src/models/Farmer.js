@@ -14,6 +14,12 @@ const FarmerSchema = new mongoose.Schema(
     crop: String,
     variety: String,
     sowingDate: Date,
+    
+    reportIntervalDays: {
+    type: Number,
+    default: 3
+},
+
 
     latitude: Number,
     longitude: Number,

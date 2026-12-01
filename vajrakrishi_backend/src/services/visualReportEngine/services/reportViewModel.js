@@ -1,3 +1,5 @@
+const { resolvePestVisualAsset } = require("./pestVisualResolver");
+
 function getReportData(report) {
   if (!report || typeof report !== "object") {
     throw new TypeError("An existing report object is required");
@@ -75,6 +77,11 @@ function buildReportViewModel(report, farmer) {
         ? {
             primaryConcern: valueOrNull(advisory.primaryConcern),
             secondaryConcern: valueOrNull(advisory.secondaryConcern),
+            visualAsset: resolvePestVisualAsset(
+              valueOrNull(advisory.pestVisualAsset),
+              advisory.crop,
+              advisory.primaryConcern
+            ),
           }
         : null,
       diseaseSection: showDiseaseSection

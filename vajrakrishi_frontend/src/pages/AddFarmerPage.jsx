@@ -11,16 +11,15 @@ export default function AddFarmerPage() {
     crop: "",
     variety: "",
     sowingDate: "",
+    reportIntervalDays: 3,
     latitude: "",
     longitude: "",
-    point1Lat: "",
-    point1Lon: "",
-    point2Lat: "",
-    point2Lon: "",
-    point3Lat: "",
-    point3Lon: "",
-    point4Lat: "",
-    point4Lon: "",
+    fieldVertices: [
+      { latitude: "", longitude: "" },
+      { latitude: "", longitude: "" },
+      { latitude: "", longitude: "" },
+      { latitude: "", longitude: "" },
+    ],
   });
 
   const navigate = useNavigate();
@@ -32,16 +31,93 @@ export default function AddFarmerPage() {
     });
   };
 
+  const handleVertexChange = (index, field, value) => {
+    setFormData((current) => ({
+      ...current,
+      fieldVertices: current.fieldVertices.map((vertex, vertexIndex) =>
+        vertexIndex === index ? { ...vertex, [field]: value } : vertex,
+      ),
+    }));
+  };
+
+  const addVertex = () => {
+    setFormData((current) => ({
+      ...current,
+      fieldVertices: [
+        ...current.fieldVertices,
+        { latitude: "", longitude: "" },
+      ],
+    }));
+  };
+
+  const removeVertex = (index) => {
+    setFormData((current) => {
+      if (current.fieldVertices.length <= 3) {
+        return current;
+      }
+
+      return {
+        ...current,
+        fieldVertices: current.fieldVertices.filter(
+          (_, vertexIndex) => vertexIndex !== index,
+        ),
+      };
+    });
+  };
+
+  const validateFieldVertices = (vertices) => {
+    if (!Array.isArray(vertices) || vertices.length < 3) {
+      return { error: "Enter at least three field vertices." };
+    }
+
+    const fieldCoordinates = [];
+
+    for (let index = 0; index < vertices.length; index += 1) {
+      const { latitude, longitude } = vertices[index];
+
+      if (
+        (typeof latitude === "string" && latitude.trim() === "") ||
+        (typeof longitude === "string" && longitude.trim() === "") ||
+        latitude == null ||
+        longitude == null
+      ) {
+        return { error: `Vertex ${index + 1} needs both latitude and longitude.` };
+      }
+
+      const numericLatitude = Number(latitude);
+      const numericLongitude = Number(longitude);
+
+      if (
+        !Number.isFinite(numericLatitude) ||
+        !Number.isFinite(numericLongitude) ||
+        numericLatitude < -90 ||
+        numericLatitude > 90 ||
+        numericLongitude < -180 ||
+        numericLongitude > 180
+      ) {
+        return { error: `Vertex ${index + 1} has an invalid latitude or longitude.` };
+      }
+
+      fieldCoordinates.push([numericLatitude, numericLongitude]);
+    }
+
+    return { fieldCoordinates };
+  };
+
   const handleSubmit = async () => {
+    const coordinateValidation = validateFieldVertices(formData.fieldVertices);
+
+    if (coordinateValidation.error) {
+      alert(coordinateValidation.error);
+      return;
+    }
+
     try {
+      const farmerDetails = { ...formData };
+      delete farmerDetails.fieldVertices;
       const farmerData = {
-        ...formData,
-        fieldCoordinates: [
-          [Number(formData.point1Lat), Number(formData.point1Lon)],
-          [Number(formData.point2Lat), Number(formData.point2Lon)],
-          [Number(formData.point3Lat), Number(formData.point3Lon)],
-          [Number(formData.point4Lat), Number(formData.point4Lon)],
-        ],
+        ...farmerDetails,
+        fieldCoordinates: coordinateValidation.fieldCoordinates,
       };
 
       await createFarmer(farmerData);
@@ -343,6 +419,31 @@ export default function AddFarmerPage() {
               </div>
             </div>
 
+            <div>
+              <label style={labelStyle}>Report Interval (Days)</label>
+              <input
+                type="number"
+                name="reportIntervalDays"
+                min="1"
+                step="1"
+                placeholder="e.g. 3"
+                value={formData.reportIntervalDays}
+                onChange={handleChange}
+                onFocus={() => setFocusedInput("reportIntervalDays")}
+                onBlur={() => setFocusedInput(null)}
+                style={getInputStyle("reportIntervalDays")}
+              />
+              <p
+                style={{
+                  margin: "6px 0 0 0",
+                  fontSize: "11px",
+                  color: colors.textMuted,
+                }}
+              >
+                Generate a new report after this many days.
+              </p>
+            </div>
+
             {/* CARD 3: ANCHOR TELEMETRY COORDINATES */}
             <div
               onMouseEnter={() => setHoveredCard("centerTelemetry")}
@@ -431,7 +532,7 @@ export default function AddFarmerPage() {
                     paddingBottom: "8px",
                   }}
                 >
-                  📐 Boundary Polygon Matrix (Geo-Fence Corners)
+                  📐 Field Boundary Vertices
                 </h3>
                 <p
                   style={{
@@ -441,12 +542,90 @@ export default function AddFarmerPage() {
                     fontWeight: "500",
                   }}
                 >
-                  Map the four peripheral corner vectors of the cultivation
-                  cluster area plot layout.
+                  Enter boundary vertices in walking order. Add vertices for
+                  irregular fields; at least three are required.
                 </p>
               </div>
 
               <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
+                {formData.fieldVertices.map((vertex, index) => (
+                  <div
+                    key={`vertex-${index}`}
+                    style={{
+                      flex: "1 1 calc(50% - 8px)",
+                      minWidth: "280px",
+                      padding: "16px",
+                      backgroundColor: colors.bgCanvas,
+                      border: `1px solid ${colors.cardBorder}`,
+                      borderRadius: "12px",
+                      boxSizing: "border-box",
+                    }}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", marginBottom: "10px" }}>
+                      <span style={{ fontSize: "10px", fontWeight: "800", color: colors.amberGold, textTransform: "uppercase", letterSpacing: "1px" }}>
+                        Vertex {index + 1}
+                      </span>
+                      <button
+                        type="button"
+                        onClick={() => removeVertex(index)}
+                        disabled={formData.fieldVertices.length <= 3}
+                        style={{
+                          border: "none",
+                          background: "transparent",
+                          color: formData.fieldVertices.length <= 3 ? colors.textMuted : "#B91C1C",
+                          cursor: formData.fieldVertices.length <= 3 ? "not-allowed" : "pointer",
+                          fontSize: "11px",
+                          fontWeight: "700",
+                        }}
+                      >
+                        Remove
+                      </button>
+                    </div>
+                    <div style={{ display: "flex", gap: "8px" }}>
+                      <input
+                        type="number"
+                        placeholder="Latitude (-90 to 90)"
+                        value={vertex.latitude}
+                        onChange={(event) => handleVertexChange(index, "latitude", event.target.value)}
+                        onFocus={() => setFocusedInput(`vertex-${index}-latitude`)}
+                        onBlur={() => setFocusedInput(null)}
+                        style={{ ...getInputStyle(`vertex-${index}-latitude`), backgroundColor: "#FFFFFF", fontFamily: "monospace" }}
+                        step="any"
+                      />
+                      <input
+                        type="number"
+                        placeholder="Longitude (-180 to 180)"
+                        value={vertex.longitude}
+                        onChange={(event) => handleVertexChange(index, "longitude", event.target.value)}
+                        onFocus={() => setFocusedInput(`vertex-${index}-longitude`)}
+                        onBlur={() => setFocusedInput(null)}
+                        style={{ ...getInputStyle(`vertex-${index}-longitude`), backgroundColor: "#FFFFFF", fontFamily: "monospace" }}
+                        step="any"
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <button
+                type="button"
+                onClick={addVertex}
+                style={{
+                  alignSelf: "flex-start",
+                  border: `1px solid ${colors.primaryGreen}`,
+                  backgroundColor: "#FFFFFF",
+                  color: colors.primaryGreen,
+                  borderRadius: "8px",
+                  padding: "10px 14px",
+                  cursor: "pointer",
+                  fontSize: "12px",
+                  fontWeight: "700",
+                }}
+              >
+                + Add vertex
+              </button>
+
+              <div style={{ display: "none" }} aria-hidden="true">
                 {/* POINT 1 */}
                 <div
                   style={{

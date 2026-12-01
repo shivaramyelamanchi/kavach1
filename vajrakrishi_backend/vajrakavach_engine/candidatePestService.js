@@ -1,11 +1,13 @@
 const cropKnowledge = require("./knowledge/cropKnowledge.json");
+const { getCanonicalCrop } = require("./cropIdentity");
 
 function getCandidatePests(crop, stage) {
+    const canonicalCrop = getCanonicalCrop(crop);
 
     const record = cropKnowledge.find(
 
         item =>
-            item.crop.toLowerCase() === crop.toLowerCase() &&
+            item.crop === canonicalCrop &&
             item.stage === stage
         
         

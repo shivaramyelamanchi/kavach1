@@ -3625,6 +3625,682 @@
     "showPestSection": true,
     "showDiseaseSection": true,
     "showScoutSection": true
+  },
+    {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Nursery Raising / Germination",
+      "te": "నారు పెంచడం / మొలకెత్తడం"
+    },
+    "DASStart": 0,
+    "DASEnd": 8,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Use raised nursery beds with well-drained soil, treat seed before sowing, and avoid overwatering to prevent seed rot.",
+      "te": "నీరు నిల్వ ఉండని ఎత్తైన నారుమడులను వాడండి, విత్తే ముందు విత్తన శుద్ధి చేయండి, విత్తనం కుళ్లిపోకుండా ఎక్కువ నీరు పెట్టవద్దు."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Achieve uniform, healthy seed germination in the nursery bed.",
+      "te": "నారుమడిలో ఏకరీతిగా ఆరోగ్యకరమైన మొలక సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check nursery bed moisture daily without waterlogging.",
+        "te": "నీరు నిలవకుండా నారుమడి తేమను ప్రతిరోజూ పరిశీలించండి."
+      },
+      {
+        "en": "Provide light shade cover if sowing during high temperatures.",
+        "te": "అధిక ఉష్ణోగ్రతలలో విత్తితే తేలికపాటి నీడ కప్పు ఏర్పాటు చేయండి."
+      },
+      {
+        "en": "Avoid pesticide spraying at this stage.",
+        "te": "ఈ దశలో పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Seedling (Nursery)",
+      "te": "నారుమొక్క దశ (నారుమడి)"
+    },
+    "DASStart": 9,
+    "DASEnd": 25,
+    "primaryPest": {
+      "en": "Cutworm",
+      "te": "కత్తిరించు పురుగు (కట్ వార్మ్)"
+    },
+    "secondaryPest": null,
+    "majorDisease": {
+      "en": "Damping Off",
+      "te": "నారు కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect seedling base for wilting or cutting damage near soil level",
+      "te": "నేల మట్టం దగ్గర నారుమొక్క వాడిపోవడం లేదా కత్తిరించిన నష్టం కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Thin out overcrowded seedlings and maintain good drainage to reduce damping off.",
+      "te": "గుంపుగా ఉన్న నారుమొక్కలను పలుచన చేసి, నారు కుళ్లు తగ్గించేందుకు మంచి నీటి పారుదల ఉంచండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Raise sturdy, disease-free seedlings ready for transplanting.",
+      "te": "నాటడానికి సిద్ధంగా ఉండే దృఢమైన, తెగులు లేని నారుమొక్కలను పెంచండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Remove and destroy seedlings showing damping-off symptoms.",
+        "te": "నారు కుళ్లు లక్షణాలు కనిపించిన మొక్కలను తొలగించి నాశనం చేయండి."
+      },
+      {
+        "en": "Check base of seedlings for cutworm damage in early morning.",
+        "te": "ఉదయం వేళల్లో నారుమొక్కల మొదళ్ల వద్ద కత్తిరించు పురుగు నష్టం కోసం చూడండి."
+      },
+      {
+        "en": "Harden seedlings by gradually reducing shade before transplanting.",
+        "te": "నాటడానికి ముందు నీడను క్రమంగా తగ్గించి నారును గట్టిపరచండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Transplanting & Establishment",
+      "te": "నాటడం మరియు స్థిరపడే దశ"
+    },
+    "DASStart": 26,
+    "DASEnd": 35,
+    "primaryPest": {
+      "en": "Cutworm",
+      "te": "కత్తిరించు పురుగు (కట్ వార్మ్)"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": null,
+    "scoutingFocus": {
+      "en": "Check transplant survival and look for cut seedlings at ground level",
+      "te": "నాటిన మొక్కల బతుకుదలను, నేల మట్టంలో కత్తిరించిన మొక్కల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Transplant during cool hours, irrigate immediately after transplanting, and gap-fill within a week.",
+      "te": "చల్లని సమయాల్లో నాటండి, నాటిన వెంటనే నీరు పెట్టండి, వారంలోపు ఖాళీలు నింపండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Ensure high transplant survival and quick recovery from transplant shock.",
+      "te": "అధిక బతుకుదల రేటు మరియు నాటిన షాక్ నుండి త్వరిత కోలుకోవడాన్ని నిర్ధారించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Count surviving plants and gap-fill missing ones promptly.",
+        "te": "బతికిన మొక్కలను లెక్కించి, లేని చోట్ల వెంటనే నింపండి."
+      },
+      {
+        "en": "Apply light irrigation to reduce transplant stress.",
+        "te": "నాటిన ఒత్తిడిని తగ్గించేందుకు తేలికపాటి నీటిపారుదల చేయండి."
+      },
+      {
+        "en": "Watch field borders for cutworm and aphid buildup.",
+        "te": "పొలం అంచుల్లో కత్తిరించు పురుగు మరియు పేనుబంక పెరుగుదల కోసం గమనించండి."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": false,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Vegetative Growth",
+      "te": "పెరుగుదల దశ"
+    },
+    "DASStart": 36,
+    "DASEnd": 50,
+    "primaryPest": {
+      "en": "Diamondback Moth",
+      "te": "వజ్రపు రెక్కల పురుగు (డైమండ్ బ్యాక్ మాత్)"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Black Rot",
+      "te": "నల్ల కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect undersides of leaves for DBM larvae and V-shaped black rot lesions at leaf margins",
+      "te": "ఆకుల అడుగుభాగంలో వజ్రపు రెక్కల పురుగు లార్వాల కోసం, ఆకు అంచుల్లో V ఆకారపు నల్ల కుళ్లు మచ్చల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Avoid excess nitrogen and remove volunteer crucifer weeds that host pests and disease.",
+      "te": "అధిక నత్రజని వాడకండి, పురుగులు మరియు తెగుళ్లకు ఆశ్రయమిచ్చే క్రూసిఫర్ కలుపు మొక్కలను తొలగించండి."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Build a healthy leaf canopy while keeping early pest and disease pressure low.",
+      "te": "తొలిదశ పురుగు మరియు తెగులు ఒత్తిడిని తక్కువగా ఉంచుతూ ఆరోగ్యకరమైన ఆకుపందిరిని పెంచండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Scout leaf undersides for small green DBM larvae.",
+        "te": "ఆకుల అడుగుభాగంలో చిన్న ఆకుపచ్చ వజ్రపు రెక్కల పురుగు లార్వాల కోసం చూడండి."
+      },
+      {
+        "en": "Inspect leaf margins for early black rot yellowing.",
+        "te": "ఆకు అంచుల్లో తొలిదశ నల్ల కుళ్లు పసుపు రంగు మార్పు కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Remove and destroy nearby crucifer weeds.",
+        "te": "సమీపంలోని క్రూసిఫర్ కలుపు మొక్కలను తొలగించి నాశనం చేయండి."
+      },
+      {
+        "en": "Apply balanced nitrogen top dressing as recommended.",
+        "te": "సిఫారసు చేసిన విధంగా సమతుల్య నత్రజని పైపాటు వేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Curd Initiation",
+      "te": "గడ్డ ఏర్పడే తొలిదశ"
+    },
+    "DASStart": 51,
+    "DASEnd": 65,
+    "primaryPest": {
+      "en": "Diamondback Moth",
+      "te": "వజ్రపు రెక్కల పురుగు (డైమండ్ బ్యాక్ మాత్)"
+    },
+    "secondaryPest": {
+      "en": "Cabbage Butterfly",
+      "te": "క్యాబేజీ సీతాకోకచిలుక"
+    },
+    "majorDisease": {
+      "en": "Downy Mildew",
+      "te": "బూజు తెగులు (డౌనీ మిల్డ్యూ)"
+    },
+    "scoutingFocus": {
+      "en": "Check central growing point for curd initiation and leaves for feeding damage or mildew growth",
+      "te": "మొక్క మధ్య భాగంలో గడ్డ ఏర్పడుతుందో లేదో, ఆకులలో తినడం నష్టం లేదా బూజు పెరుగుదల కోసం పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Ensure adequate but not excess moisture, and improve airflow between rows to reduce mildew risk.",
+      "te": "తగినంత తేమ ఉంచండి కానీ ఎక్కువ కాకుండా చూసుకోండి, బూజు ప్రమాదాన్ని తగ్గించేందుకు వరుసల మధ్య గాలి ప్రసరణను మెరుగుపరచండి."
+    },
+    "seasonSensitivity": {
+      "en": "Very High",
+      "te": "చాలా అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect the growing point to ensure clean, uniform curd initiation.",
+      "te": "శుభ్రమైన, ఏకరీతి గడ్డ ఏర్పాటు కోసం మొక్క మధ్య భాగాన్ని రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect the central whorl closely for larval feeding before curd forms.",
+        "te": "గడ్డ ఏర్పడకముందే మొక్క మధ్య భాగంలో లార్వా తినడం కోసం దగ్గరగా పరిశీలించండి."
+      },
+      {
+        "en": "Watch leaf undersides for pale yellow patches indicating downy mildew.",
+        "te": "బూజు తెగులును సూచించే లేత పసుపు మచ్చల కోసం ఆకుల అడుగుభాగంలో గమనించండి."
+      },
+      {
+        "en": "Avoid overhead irrigation late in the day.",
+        "te": "రోజు చివర్లో పైనుండి నీరు పెట్టడం మానుకోండి."
+      },
+      {
+        "en": "Control weeds and thin dense canopy areas for better airflow.",
+        "te": "కలుపును నియంత్రించి, గాలి ప్రసరణ కోసం దట్టమైన ఆకుపందిరి ప్రాంతాలను పలుచన చేయండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Curd Development",
+      "te": "గడ్డ అభివృద్ధి దశ"
+    },
+    "DASStart": 66,
+    "DASEnd": 85,
+    "primaryPest": {
+      "en": "Cabbage Head Borer (Tobacco Caterpillar)",
+      "te": "పొగాకు లద్దె పురుగు (గడ్డ తొలుచు పురుగు)"
+    },
+    "secondaryPest": {
+      "en": "Aphids",
+      "te": "పేనుబంక"
+    },
+    "majorDisease": {
+      "en": "Alternaria Leaf Spot",
+      "te": "ఆల్టర్నేరియా ఆకుమచ్చ తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Part outer leaves to inspect the curd surface directly for larvae, discoloration, or rot",
+      "te": "గడ్డ ఉపరితలాన్ని నేరుగా పరిశీలించేందుకు బయటి ఆకులను తొలగించి లార్వాలు, రంగు మారడం లేదా కుళ్లు కోసం చూడండి"
+    },
+    "precautions": {
+      "en": "Tie or fold outer leaves over the curd (blanching) to protect from sun and pests where the variety requires it.",
+      "te": "అవసరమైన రకాల్లో గడ్డను ఎండ మరియు పురుగుల నుండి రక్షించేందుకు బయటి ఆకులను కట్టి కప్పండి (బ్లాంచింగ్)."
+    },
+    "seasonSensitivity": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "stageImportance": {
+      "en": "Critical",
+      "te": "అత్యంత కీలకం"
+    },
+    "todayPriority": {
+      "en": "Protect curd quality and size as it enlarges toward market maturity.",
+      "te": "మార్కెట్ పక్వానికి చేరే కొద్దీ గడ్డ నాణ్యత మరియు పరిమాణాన్ని రక్షించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Gently part outer leaves to check curd surface for larvae or rot.",
+        "te": "గడ్డ ఉపరితలంలో లార్వాలు లేదా కుళ్లు కోసం బయటి ఆకులను మెల్లగా తొలగించి చూడండి."
+      },
+      {
+        "en": "Check lower and outer leaves for Alternaria leaf spot lesions.",
+        "te": "కింది మరియు బయటి ఆకులలో ఆల్టర్నేరియా ఆకుమచ్చ లక్షణాల కోసం పరిశీలించండి."
+      },
+      {
+        "en": "Tie outer leaves over curds to prevent yellowing and pest entry.",
+        "te": "పసుపు రంగుకు మారకుండా మరియు పురుగులు చేరకుండా బయటి ఆకులను గడ్డపై కట్టండి."
+      },
+      {
+        "en": "Maintain even soil moisture to prevent curd cracking or discoloration.",
+        "te": "గడ్డ పగుళ్లు లేదా రంగు మార్పును నివారించేందుకు నేల తేమను సమానంగా ఉంచండి."
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Cauliflower",
+    "stage": {
+      "en": "Maturity & Harvest",
+      "te": "పక్వత మరియు కోత దశ"
+    },
+    "DASStart": 86,
+    "DASEnd": 100,
+    "primaryPest": {
+      "en": "Diamondback Moth",
+      "te": "వజ్రపు రెక్కల పురుగు (డైమండ్ బ్యాక్ మాత్)"
+    },
+    "secondaryPest": null,
+    "majorDisease": {
+      "en": "Black Rot",
+      "te": "నల్ల కుళ్లు తెగులు"
+    },
+    "scoutingFocus": {
+      "en": "Inspect curd compactness, color, and size to judge harvest readiness",
+      "te": "కోతకు సిద్ధత తెలుసుకునేందుకు గడ్డ గట్టిదనం, రంగు మరియు పరిమాణాన్ని పరిశీలించండి"
+    },
+    "precautions": {
+      "en": "Harvest before curds loosen, turn ricey, or discolor; harvest during cool morning hours.",
+      "te": "గడ్డ వదులుగా మారడం, గింజల్లా మారడం లేదా రంగు మారడం కంటే ముందే కోయండి; చల్లని ఉదయం వేళల్లో కోత కోయండి."
+    },
+    "seasonSensitivity": {
+      "en": "Medium",
+      "te": "మధ్యస్థం"
+    },
+    "stageImportance": {
+      "en": "High",
+      "te": "అధికం"
+    },
+    "todayPriority": {
+      "en": "Harvest at peak curd quality and minimize field and post-harvest losses.",
+      "te": "గరిష్ట గడ్డ నాణ్యత వద్ద కోత కోసి, పొలం మరియు కోత అనంతర నష్టాలను తగ్గించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Harvest curds when compact, firm, and of market-preferred size.",
+        "te": "గడ్డ గట్టిగా, దృఢంగా, మార్కెట్ కు నచ్చిన పరిమాణంలో ఉన్నప్పుడు కోయండి."
+      },
+      {
+        "en": "Remove and discard curds with rot or discoloration.",
+        "te": "కుళ్లు లేదా రంగు మారిన గడ్డలను తొలగించి పారవేయండి."
+      },
+      {
+        "en": "Leave a few wrapper leaves on the curd for transport protection.",
+        "te": "రవాణా సమయంలో రక్షణ కోసం గడ్డపై కొన్ని చుట్టు ఆకులను ఉంచండి."
+      },
+      {
+        "en": "Clear and destroy crop residue promptly to reduce pest carryover.",
+        "te": "పురుగుల వ్యాప్తిని తగ్గించేందుకు పంట అవశేషాలను వెంటనే తొలగించి నాశనం చేయండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  
+  {
+    "crop": "Chickpea",
+    "stage": { "en": "Germination", "te": "మొలకెత్తడం" },
+    "DASStart": 0,
+    "DASEnd": 7,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": null,
+    "scoutingFocus": null,
+    "precautions": {
+      "en": "Treat seed with Trichoderma viride (4 g/kg) or Carbendazim + Thiram, then Rhizobium culture; sow 5-8 cm deep in residual soil moisture.",
+      "te": "విత్తనాన్ని ట్రైకోడెర్మా విరిడి (4 గ్రా./కిలో) లేదా కార్బెండజిమ్ + థైరమ్‌తో, ఆ తర్వాత రైజోబియం కల్చర్‌తో శుద్ధి చేసి, మిగిలిన నేల తేమలో 5-8 సెం.మీ. లోతులో విత్తండి."
+    },
+    "seasonSensitivity": { "en": "Medium", "te": "మధ్యస్థం" },
+    "stageImportance": { "en": "Low", "te": "తక్కువ" },
+    "todayPriority": {
+      "en": "Establish uniform germination using residual soil moisture.",
+      "te": "మిగిలిన నేల తేమతో ఏకరీతి మొలకెత్తడాన్ని సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Confirm seed is treated before sowing to prevent wilt and root rot.",
+        "te": "ఎండు తెగులు మరియు వేరు కుళ్లు నివారణకు విత్తే ముందు విత్తన శుద్ధి చేసినట్లు నిర్ధారించుకోండి."
+      },
+      {
+        "en": "Verify sowing depth is uniform and seed is placed in moist soil.",
+        "te": "విత్తే లోతు ఏకరీతిగా ఉందో, విత్తనం తేమ నేలలో పడిందో సరిచూసుకోండి."
+      },
+      {
+        "en": "Avoid irrigation immediately after sowing to prevent soil crusting and seed rot.",
+        "te": "నేల గట్టిపడకుండా, విత్తనం కుళ్లకుండా విత్తిన వెంటనే నీరు పెట్టడం మానండి."
+      },
+      {
+        "en": "Do not perform unnecessary pesticide spraying during this period.",
+        "te": "ఈ దశలో అనవసరమైన పురుగుమందుల పిచికారీ చేయవద్దు."
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": false,
+    "showDiseaseSection": false,
+    "showScoutSection": false
+  },
+  {
+    "crop": "Chickpea",
+    "stage": { "en": "Establishment", "te": "స్థాపన దశ" },
+    "DASStart": 8,
+    "DASEnd": 25,
+    "primaryPest": { "en": "Cutworm", "te": "మొక్కలు కత్తిరించే పురుగు" },
+    "secondaryPest": { "en": "Termite", "te": "చెదపురుగులు" },
+    "majorDisease": { "en": "Collar Rot", "te": "కాలర్ కుళ్లు తెగులు" },
+    "scoutingFocus": {
+      "en": "Seedling base and soil surface",
+      "te": "నారుమొక్కల అడుగుభాగం మరియు నేల ఉపరితలం"
+    },
+    "precautions": {
+      "en": "Complete gap filling by 10-12 DAS and take up first weeding at 20-25 DAS; avoid waterlogging.",
+      "te": "10-12 రోజుల్లోపు ఖాళీలు పూడ్చండి, 20-25 రోజులకు మొదటి కలుపు తీయండి; నీరు నిలవకుండా చూడండి."
+    },
+    "seasonSensitivity": { "en": "Medium", "te": "మధ్యస్థం" },
+    "stageImportance": { "en": "Low", "te": "తక్కువ" },
+    "todayPriority": {
+      "en": "Achieve high seedling survival and a healthy root zone.",
+      "te": "అధిక నారుమొక్కల మనుగడ మరియు ఆరోగ్యకరమైన వేరు వ్యవస్థను సాధించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Look for seedlings cut at the soil line, especially in the early morning",
+        "te": "ముఖ్యంగా ఉదయం వేళ నేల మట్టం వద్ద కత్తిరించిన నారుమొక్కల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Examine the collar region of wilting seedlings for rotting or white fungal growth",
+        "te": "వాడిపోతున్న నారుమొక్కల కాలర్ ప్రాంతంలో కుళ్లు లేదా తెల్లని బూజు కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Count emerged plants along rows and fill gaps where plants are missing",
+        "te": "వరుసల వెంట మొలకెత్తిన మొక్కలను లెక్కించి, లేని చోట్ల ఖాళీలు పూడ్చండి"
+      },
+      {
+        "en": "Check dry patches for termite activity and soil tunnels near roots",
+        "te": "ఎండిన ప్రాంతాల్లో చెదపురుగుల ఉనికి, వేర్ల దగ్గర మట్టి సొరంగాల కోసం పరిశీలించండి"
+      }
+    ],
+    "reportMode": "ESTABLISHMENT",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chickpea",
+    "stage": { "en": "Vegetative", "te": "పెరుగుదల దశ" },
+    "DASStart": 26,
+    "DASEnd": 45,
+    "primaryPest": { "en": "Aphid", "te": "పేనుబంక" },
+    "secondaryPest": { "en": "Pod Borer (early larvae)", "te": "కాయతొలుచు పురుగు (తొలిదశ లార్వా)" },
+    "majorDisease": { "en": "Fusarium Wilt", "te": "ఫ్యూసేరియం ఎండు తెగులు" },
+    "scoutingFocus": {
+      "en": "Growing tips and whole-plant wilting",
+      "te": "చిగురు కొనలు మరియు మొత్తం మొక్క వాడిపోవడం"
+    },
+    "precautions": {
+      "en": "Complete weeding by 30-35 DAS; nip terminal buds at 30-35 DAS to promote branching; avoid excess irrigation.",
+      "te": "30-35 రోజుల్లోపు కలుపు తీయడం పూర్తి చేయండి; కొమ్మలు పెరిగేందుకు 30-35 రోజులకు చిగురు కొనలు తుంచండి; అధిక నీటి తడులు వద్దు."
+    },
+    "seasonSensitivity": { "en": "Medium", "te": "మధ్యస్థం" },
+    "stageImportance": { "en": "Medium", "te": "మధ్యస్థం" },
+    "todayPriority": {
+      "en": "Build a healthy, well-branched plant frame.",
+      "te": "ఆరోగ్యకరమైన, బాగా కొమ్మలు వేసిన మొక్క నిర్మాణాన్ని పెంపొందించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Inspect growing tips and tender leaves for aphid colonies",
+        "te": "చిగురు కొనలు మరియు లేత ఆకులపై పేనుబంక గుంపుల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Mark plants that wilt suddenly with yellowing; uproot one and check for browning inside the stem",
+        "te": "పసుపు రంగుతో ఒక్కసారిగా వాడిపోయిన మొక్కలను గుర్తించి, ఒకటి పీకి కాండం లోపల గోధుమ రంగు కోసం చూడండి"
+      },
+      {
+        "en": "Complete weeding and nip terminal buds to encourage branching",
+        "te": "కలుపు తీయడం పూర్తి చేసి, కొమ్మలు వచ్చేందుకు చిగురు కొనలు తుంచండి"
+      },
+      {
+        "en": "Install pheromone traps (5 per acre) to start monitoring pod borer moths early",
+        "te": "కాయతొలుచు పురుగు రెక్కల పురుగులను ముందే గమనించేందుకు ఎకరాకు 5 లింగాకర్షక బుట్టలు ఏర్పాటు చేయండి"
+      }
+    ],
+    "reportMode": "EARLY_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chickpea",
+    "stage": { "en": "Flowering", "te": "పూత దశ" },
+    "DASStart": 46,
+    "DASEnd": 70,
+    "primaryPest": { "en": "Pod Borer (Helicoverpa)", "te": "కాయతొలుచు పురుగు (హెలికోవర్పా)" },
+    "secondaryPest": { "en": "Aphid", "te": "పేనుబంక" },
+    "majorDisease": { "en": "Dry Root Rot", "te": "పొడి వేరు కుళ్లు తెగులు" },
+    "scoutingFocus": {
+      "en": "Flowers, tender pods and canopy",
+      "te": "పూలు, లేత కాయలు మరియు ఆకుల విస్తరణ"
+    },
+    "precautions": {
+      "en": "Give one light irrigation at flowering if soil is dry; avoid heavy irrigation and avoid spraying during peak flowering without need.",
+      "te": "నేల ఎండి ఉంటే పూత సమయంలో ఒక తేలికపాటి తడి ఇవ్వండి; భారీ నీటి తడులు, అవసరం లేకుండా పూత సమయంలో పిచికారీ వద్దు."
+    },
+    "seasonSensitivity": { "en": "High", "te": "అధికం" },
+    "stageImportance": { "en": "Critical", "te": "అత్యంత కీలకం" },
+    "todayPriority": {
+      "en": "Protect flowers and early pods from pod borer damage.",
+      "te": "కాయతొలుచు పురుగు నష్టం నుండి పూలు మరియు తొలి కాయలను కాపాడండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check pheromone trap catches every 2-3 days and note moth counts",
+        "te": "ప్రతి 2-3 రోజులకు లింగాకర్షక బుట్టల్లో పడిన పురుగులను పరిశీలించి సంఖ్య నమోదు చేయండి"
+      },
+      {
+        "en": "Inspect flowers and young pods for eggs and small green or brown caterpillars",
+        "te": "పూలు మరియు లేత కాయలపై గుడ్లు, చిన్న ఆకుపచ్చ లేదా గోధుమ రంగు గొంగళి పురుగుల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Place bird perches (T-shaped) in the field to attract natural predators",
+        "te": "సహజ శత్రు పక్షులను ఆకర్షించేందుకు పొలంలో T ఆకారపు పక్షి స్థావరాలు ఏర్పాటు చేయండి"
+      },
+      {
+        "en": "Pull out dried plants with blackened roots and check for dry root rot in drying patches",
+        "te": "ఎండుతున్న ప్రాంతాల్లో నల్లబడిన వేర్లతో ఎండిన మొక్కలను పీకి పొడి వేరు కుళ్లు కోసం పరిశీలించండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chickpea",
+    "stage": { "en": "Pod_Formation", "te": "కాయ ఏర్పాటు దశ" },
+    "DASStart": 71,
+    "DASEnd": 95,
+    "primaryPest": { "en": "Pod Borer (Helicoverpa)", "te": "కాయతొలుచు పురుగు (హెలికోవర్పా)" },
+    "secondaryPest": { "en": "Semilooper", "te": "సెమీలూపర్ పురుగు" },
+    "majorDisease": { "en": "Dry Root Rot", "te": "పొడి వేరు కుళ్లు తెగులు" },
+    "scoutingFocus": {
+      "en": "Developing pods and root zone",
+      "te": "ఏర్పడుతున్న కాయలు మరియు వేరు ప్రాంతం"
+    },
+    "precautions": {
+      "en": "Keep moisture adequate during pod filling without waterlogging; remove and destroy affected plants.",
+      "te": "కాయ నిండే సమయంలో నీరు నిలవకుండా తగినంత తేమను కాపాడండి; తెగులు సోకిన మొక్కలను తీసివేసి నాశనం చేయండి."
+    },
+    "seasonSensitivity": { "en": "High", "te": "అధికం" },
+    "stageImportance": { "en": "High", "te": "అధికం" },
+    "todayPriority": {
+      "en": "Limit pod damage to maximize seed fill and yield.",
+      "te": "గింజ నిండడం మరియు దిగుబడిని గరిష్టం చేసేందుకు కాయ నష్టాన్ని తగ్గించండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Open a sample of pods to look for bore holes, larvae and chewed seeds",
+        "te": "కాయలను తెరిచి రంధ్రాలు, లార్వాలు మరియు తిన్న గింజల కోసం పరిశీలించండి"
+      },
+      {
+        "en": "Count larvae on several plants at random across the field to judge infestation level",
+        "te": "పొలం అంతటా యాదృచ్ఛికంగా కొన్ని మొక్కలపై లార్వాలను లెక్కించి ఉధృతిని అంచనా వేయండి"
+      },
+      {
+        "en": "Hand-pick and destroy larvae where infestation is still low",
+        "te": "ఉధృతి తక్కువగా ఉన్నచోట లార్వాలను ఏరి నాశనం చేయండి"
+      },
+      {
+        "en": "Uproot and remove wilted plants with dry, brittle roots to limit spread",
+        "te": "వ్యాప్తిని తగ్గించేందుకు ఎండిన, పెళుసైన వేర్లతో వాడిపోయిన మొక్కలను పీకి తొలగించండి"
+      }
+    ],
+    "reportMode": "PEST_MONITORING",
+    "showPestSection": true,
+    "showDiseaseSection": true,
+    "showScoutSection": true
+  },
+  {
+    "crop": "Chickpea",
+    "stage": { "en": "Harvest", "te": "కోత దశ" },
+    "DASStart": 96,
+    "DASEnd": 115,
+    "primaryPest": null,
+    "secondaryPest": null,
+    "majorDisease": { "en": "Dry Root Rot", "te": "పొడి వేరు కుళ్లు తెగులు" },
+    "scoutingFocus": {
+      "en": "Pod colour, leaf drop and seed dryness on sample plants",
+      "te": "నమూనా మొక్కలలో కాయ రంగు, ఆకు రాలడం మరియు గింజ ఆరడం"
+    },
+    "precautions": {
+      "en": "Harvest when leaves turn yellow-brown and drop, and most pods turn straw coloured; dry seed well (9-10% moisture) before storage.",
+      "te": "ఆకులు పసుపు-గోధుమ రంగులోకి మారి రాలి, ఎక్కువ కాయలు గడ్డి రంగులోకి వచ్చినప్పుడు కోత కోయండి; నిల్వకు ముందు గింజలను బాగా ఆరబెట్టండి (9-10% తేమ)."
+    },
+    "seasonSensitivity": { "en": "Medium", "te": "మధ్యస్థం" },
+    "stageImportance": { "en": "High", "te": "అధికం" },
+    "todayPriority": {
+      "en": "Confirm maturity and complete timely harvest.",
+      "te": "పక్వతను నిర్ధారించి సకాలంలో కోతను పూర్తి చేయండి."
+    },
+    "recommendedActions": [
+      {
+        "en": "Check sample pods for hard, fully filled seeds that rattle when shaken.",
+        "te": "గట్టిగా, పూర్తిగా నిండి, ఊపినప్పుడు శబ్దం చేసే గింజల కోసం నమూనా కాయలను పరిశీలించండి."
+      },
+      {
+        "en": "Plan harvest once most pods have turned straw coloured and leaves have shed.",
+        "te": "ఎక్కువ కాయలు గడ్డి రంగులోకి మారి ఆకులు రాలిన తర్వాత కోతను ప్రణాళిక వేయండి."
+      },
+      {
+        "en": "Sun-dry harvested plants for a few days before threshing.",
+        "te": "నూర్చే ముందు కోసిన మొక్కలను కొన్ని రోజులు ఎండలో ఆరబెట్టండి."
+      },
+      {
+        "en": "Clear field residue promptly to reduce disease carryover to the next crop.",
+        "te": "తదుపరి పంటకు తెగులు వ్యాప్తిని తగ్గించేందుకు పొలంలోని అవశేషాలను వెంటనే తొలగించండి."
+      }
+    ],
+    "reportMode": "HARVEST",
+    "showPestSection": false,
+    "showDiseaseSection": true,
+    "showScoutSection": true
   }
 
 ]

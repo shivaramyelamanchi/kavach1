@@ -18,6 +18,10 @@ const ReportSchema = new mongoose.Schema(
       type: String,
       default: "Generated",
     },
+
+    schedulerRunId: {
+  type: String,
+},
   },
   {
     timestamps: true,

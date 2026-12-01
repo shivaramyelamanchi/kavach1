@@ -189,8 +189,19 @@ export default function FarmerReportsPage() {
     }
   >
     👁 View Visual Report
-  </button>
-</td>
+   </button>
+
+   <button
+     onClick={() =>
+       window.open(
+         `http://localhost:5000/api/reports/${report._id}/pdf`,
+         "_blank"
+       )
+     }
+   >
+     PDF Report
+   </button>
+ </td>
               </tr>
             ))}
           </tbody>

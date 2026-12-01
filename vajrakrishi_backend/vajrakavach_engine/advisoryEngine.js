@@ -7,12 +7,14 @@ const calculateRisk = require("./riskEngine");
 const getFieldEdges = require("./fieldEngine");
 const getScoutDirection = require("./windEngine");
 const generateReport = require("./reportGenerator");
+const { getCanonicalCrop } = require("./cropIdentity");
 
 async function generateAdvisory(farmerData) {
 
     const das = calculateDAS(farmerData.sowingDate);
+    const canonicalCrop = getCanonicalCrop(farmerData.crop);
 
-    const stage = getStage(farmerData.crop, das);
+    const stage = getStage(canonicalCrop, das);
 
     const season = getSeason();
 
@@ -31,7 +33,7 @@ async function generateAdvisory(farmerData) {
 );
 
     const pests = getCandidatePests(
-        farmerData.crop,
+        canonicalCrop,
         stage
     );
 
