@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # VAJRAKAVACH INTELLIGENCE ENGINE V1
 ##Nayani Karthik
 ## Overview
@@ -225,3 +226,6 @@ The engine is independent of:
 * Frontend
 
 The backend only needs to pass farmer data and consume the advisory output.
+=======
+# kavach1
+>>>>>>> ec796a7d64502028597bb7f3dc1e5aacdd88e68f
